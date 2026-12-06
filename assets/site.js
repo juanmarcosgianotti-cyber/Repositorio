@@ -7,6 +7,17 @@
     nombre: 'Calculá Fácil',
     adsenseClient: '', // ej.: 'ca-pub-1234567890123456'
     donacionUrl: '', // ej.: 'https://cafecito.app/tu-usuario'
+    // Enlaces de referido. Mientras `url` esté vacía (o no empiece con https://) no se muestra nada.
+    // `paginas`: archivos de herramientas/ donde aparece el recuadro, debajo de la calculadora.
+    referidos: [
+      {
+        paginas: ['plazo-fijo.html', 'cuotas-o-contado.html', 'aguinaldo.html'],
+        titulo: '¿Querés comparar con otras inversiones?',
+        texto: 'Los fondos money market, las cauciones y las letras del Tesoro rinden distinto que el plazo fijo. Se operan desde una cuenta gratuita en un agente (ALyC) registrado en la CNV.',
+        boton: 'Abrir una cuenta', // ej.: 'Abrir cuenta en <nombre del broker>'
+        url: '', // tu link de referido
+      },
+    ],
   };
 
   const script = document.currentScript;
@@ -44,6 +55,37 @@
       ads.crossOrigin = 'anonymous';
       ads.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}`;
       document.head.append(ads);
+    }
+
+    montarReferidos();
+  }
+
+  // Recuadros de referido configurados en SITE.referidos para la página actual.
+  function montarReferidos() {
+    const pagina = location.pathname.split('/').pop();
+    const activos = SITE.referidos.filter((r) => /^https:\/\//.test(r.url) && r.paginas.includes(pagina));
+    let anterior = document.querySelector('.calculadora');
+    for (const r of activos) {
+      const caja = document.createElement('aside');
+      caja.className = 'referido';
+      const titulo = document.createElement('p');
+      titulo.className = 'referido-titulo';
+      titulo.textContent = r.titulo;
+      const texto = document.createElement('p');
+      texto.textContent = r.texto;
+      const boton = document.createElement('a');
+      boton.className = 'btn';
+      boton.href = r.url;
+      boton.rel = 'sponsored noopener';
+      boton.target = '_blank';
+      boton.textContent = r.boton;
+      const aviso = document.createElement('p');
+      aviso.className = 'nota';
+      aviso.textContent = 'Enlace de referido: si abrís una cuenta, este sitio puede recibir una bonificación, sin costo para vos. No es una recomendación de inversión.';
+      caja.append(titulo, texto, boton, aviso);
+      if (anterior) anterior.after(caja);
+      else document.querySelector('main').append(caja);
+      anterior = caja;
     }
   }
 

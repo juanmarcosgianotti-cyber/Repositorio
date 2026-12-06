@@ -7,6 +7,7 @@
   --accent: #1f6feb;
   --accent-soft: #e8f0fe;
   --error: #b42318;
+  --on-accent: #ffffff;
   --radius: 10px;
   color-scheme: light dark;
 }
@@ -21,6 +22,7 @@
     --accent: #58a6ff;
     --accent-soft: #15243a;
     --error: #ff8a80;
+    --on-accent: #0f1419;
   }
 }
 
@@ -106,4 +108,9 @@ details { border-bottom: 1px solid var(--border); padding: 10px 0; }
 summary { cursor: pointer; font-weight: 600; }
 
 .site-footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; text-align: center; padding: 20px 16px 32px; }
-.btn-donar { display: inline-block; background: var(--accent); color: #fff; padding: 8px 16px; border-radius: 999px; text-decoration: none; font-weight: 600; }
+.btn, .btn-donar { display: inline-block; background: var(--accent); color: var(--on-accent); padding: 8px 16px; border-radius: 999px; text-decoration: none; font-weight: 600; }
+
+.referido { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: var(--radius); padding: 14px 18px; margin: 20px 0; }
+.referido p { margin: 0 0 10px; }
+.referido-titulo { font-weight: 700; }
+.referido .nota { margin: 10px 0 0; font-size: 0.82rem; }
