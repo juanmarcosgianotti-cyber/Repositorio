@@ -3,3 +3,4 @@ work/
 *.STL
 *.3mf
 img/
+__pycache__/
