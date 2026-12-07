@@ -33,8 +33,19 @@ Pipeline code: `.claude/skills/stl-explainer-video/gen/` (see SKILL.md, "Automat
 10. Schedule with `send_later` (into this session): EN the same day 20:00 UTC, ES the next day 23:00 UTC (alternate 20:00/23:00 for the EN slot
     per aprendizajes.md). Each message: `INSTAGRAM_POST_IG_USER_MEDIA` (media_type REELS, share_to_feed true, thumb_offset ms of a frame with
     the hook, video_file {name, mimetype video/mp4, s3key}, caption) then `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH` (max_wait_seconds 180),
-    fallback raw URL, then measure the previous posts and update `videos/aprendizajes.md`, remind the user to post TikTok/YouTube.
-11. Send the user both mp4 (SendUserFile) + ready-to-paste captions for YouTube Shorts and TikTok (EN and ES), in Spanish.
+    fallback raw URL, then measure the previous posts and update `videos/aprendizajes.md`.
+10b. TikTok + YouTube Shorts through **Metricool** (Composio toolkit `metricool_mcp`, brand/blogId `8646730`, timezone
+    `America/Argentina/Buenos_Aires`): same day and hour as each Instagram post (20:00 UTC = 17:00 ART, 23:00 UTC = 20:00 ART).
+    `METRICOOL_MCP_CREATE_SCHEDULED_POST`, **one post per network** (tailored text), `media` = the commit-pinned raw GitHub URL of the mp4.
+    Metricool copies the file to static.metricool.com when scheduling, so `tmp_publish/` copies are no longer needed by Metricool afterwards.
+    - TikTok: `providers [{"network":"tiktok"}]`, `text` = full caption (search HowItPrints, not "link in bio"),
+      `tiktokData {title: <hook line> (required), privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand true, isAigc true, autoAddMusic false}`.
+    - YouTube: `providers [{"network":"youtube"}]`, `text` = description, `youtubeData {title, type "short", privacy "public",
+      tags, category HOWTO_STYLE, madeForKids false, isAiGeneratedContent true}`.
+    - Do not send `videoThumbnailUrl`/`videoCoverMilliseconds` (rejected on unverified YouTube channels).
+    - Never post Instagram through Metricool: Instagram stays on Composio `instagram_jube-fives`.
+    - Verify the next day: `METRICOOL_MCP_GET_SCHEDULED_POSTS` (extendedRange true) and `YOUTUBE_LIST_CHANNEL_VIDEOS mine=true` (no "Deleted video").
+11. Send the user both mp4 (SendUserFile) and say, in Spanish, what is scheduled where and when. No manual-upload reminders.
 12. Update `cola.json` (status `"programado"` + dates), commit + push. Delete the `tmp_publish/` files after both posts are live.
 
 ## Captions (template)

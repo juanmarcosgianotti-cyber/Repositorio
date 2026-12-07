@@ -22,7 +22,7 @@ Render 3D · voz IA
 #impresion3d #impresora3d #navidad #papelderegalo #3dprinting
 ```
 
-## YouTube Shorts (a mano: + → Subir video → Programar, el mismo día y a la misma hora que Instagram)
+## YouTube Shorts (lo programa Claude en Metricool, el mismo día y a la misma hora que Instagram)
 
 **Título (inglés):**
 ```
@@ -56,6 +56,6 @@ Render 3D · voz IA
 #impresion3d #navidad #papelderegalo
 ```
 
-## TikTok (a mano, a la misma hora)
+## TikTok (lo programa Claude en Metricool, a la misma hora)
 
-Pegá el texto de Instagram, pero cambiá `→ link in bio` por `→ search HowItPrints` (en español: `→ busca HowItPrints`). Antes de publicar, activá **"Contenido generado por IA"**.
+El texto de Instagram, cambiando `→ link in bio` por `→ search HowItPrints` (en español: `→ busca HowItPrints`), con la etiqueta de contenido generado por IA y "Tu marca" activadas.
