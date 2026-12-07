@@ -74,3 +74,8 @@ Prueba propia:
 - TikTok (7/12 12:40 UTC, por Metricool): recién publicado, medir el 8/12.
 - Lectura: 0 compartidos es la señal floja. Los próximos guiones tienen que dar una razón para mandárselo a alguien
   (pregunta tipo "¿a quién se lo regalarías?" / "¿quién es el asador de la familia?"), y el video tiene que ser más corto que 17 s (el perro y el cortador duran 12 s).
+
+## 7/12: GIF del render en la publicación de Cults (experimento de conversión)
+- Cortador: GIF 460×460 (uso + vuelta 360°, 5,9 MB) agregado como imagen 2 con `createIllustration`; Cults lo copia a su servidor.
+- Línea de base al 7/12: 4.093 vistas, 11 descargas (0,27 %). Medir vistas/descargas el 21/12 y comparar con el ritmo previo.
+- La portada sigue siendo el GIF "Video sin título – Clipchamp" del usuario: parece un video promocional de un producto comercial. No se tocó; se le recomendó cambiarlo.

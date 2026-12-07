@@ -46,6 +46,9 @@ Pipeline code: `.claude/skills/stl-explainer-video/gen/` (see SKILL.md, "Automat
     - Never post Instagram through Metricool: Instagram stays on Composio `instagram_jube-fives`.
     - Verify the next day: `METRICOOL_MCP_GET_SCHEDULED_POSTS` (extendedRange true) and `YOUTUBE_LIST_CHANNEL_VIDEOS mine=true` (no "Deleted video").
 11. Send the user both mp4 (SendUserFile) and say, in Spanish, what is scheduled where and when. No manual-upload reminders.
+11b. Cults listing: build a square GIF (use shot + hero turntable, ~460 px, <6 MB, shared palette) and add it with
+    `createIllustration(creationId: <identifier>, imageUrl: <raw GitHub URL>, position: 2)` (Composio `CULTS_GRAPH_QL_POST`, account `cults_unput-carol`).
+    Never replace or delete the owner's images without asking. Cults copies the file, so the staged GIF can be deleted right after.
 12. Update `cola.json` (status `"programado"` + dates), commit + push. Delete the `tmp_publish/` files after both posts are live.
 
 ## Captions (template)

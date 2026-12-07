@@ -11,7 +11,18 @@
    "why_now": "Navidad: publicar antes del 12/12",
    "send_to": "al que envuelve torcido",
    "wow": "corte recto en un deslizamiento",
-   "status": "en producción"
+   "status": "programado",
+   "programado": {
+    "instagram": [
+     "2026-12-09T20:00Z EN",
+     "2026-12-10T23:00Z ES"
+    ],
+    "tiktok_youtube_metricool": [
+     "2026-12-09 17:00 ART EN",
+     "2026-12-10 20:00 ART ES"
+    ],
+    "cults_gif": "agregado 2026-12-07 (posición 2)"
+   }
   },
   {
    "slug": "garras-de-oso-meat-claws",
