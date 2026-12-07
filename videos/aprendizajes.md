@@ -88,3 +88,7 @@ Prueba propia:
 - TikTok y YouTube Short: Metricool 17:00 ART (a las 20:01 UTC seguían "Pending").
 - TikTok dino EN (7716541146025037063): 0 reproducciones a las ~6 h. Cuenta TikTok creada ~15 h antes del primer post, publicado por API: sospecha de retención por cuenta nueva. Comparar con el perro.
 - Corregido voseo ("Contame") en las descripciones ES de YouTube del perro, dino y cortador: la marca usa español neutro.
+- Metricool tardó ~50 min en publicar el TikTok y el Short del perro (17:00 → publicados entre 17:48 y 17:56 ART), mostrando "publishing" todo ese tiempo. NO reprogramar antes de 1 h: el reintento (post 458412442) generó un Short duplicado.
+  - TikTok perro EN: https://www.tiktok.com/@how.it.prints/video/7716667667561598228
+  - Short perro EN: https://www.youtube.com/shorts/TYweJcLTHTk
+- YouTube verificado por teléfono el 7/12 (links clicables). La API de YouTube vía Composio se quedó sin cupo diario el 7/12 (se renueva 08:00 UTC).
