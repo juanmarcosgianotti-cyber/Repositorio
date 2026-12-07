@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Composio",
+      "mcp__claude-code-remote__send_later",
+      "mcp__claude-code-remote__get_trigger",
+      "mcp__claude-code-remote__update_trigger"
+    ]
+  }
+}
