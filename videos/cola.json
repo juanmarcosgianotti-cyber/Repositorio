@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-07",
- "rules": "Siguiente = primer 'pendiente' (saltar 'en espera'). Al publicar: status='publicado', fechas y métricas en aprendizajes.md.",
+ "rules": "Siguiente = primer 'pendiente' (saltar 'en espera'). Al publicar: status='publicado', fechas y métricas en aprendizajes.md. Diciembre 2026: hasta el 21/12 van primero los diseños que sirven de regalo (garras, cubos, lápiz, gorras, puerco espín); jardín y verano después.",
  "queue": [
   {
    "slug": "cortador-para-papeles-en-rollo",
@@ -25,14 +25,14 @@
    "status": "pendiente"
   },
   {
-   "slug": "regadora-de-vacio",
-   "name": "Vacuum Watering Can – Thumb-Controlled Plant Waterer",
-   "url": "https://cults3d.com/en/3d-model/home/regadora-de-vacio",
-   "dl": 3,
-   "views": 2776,
-   "why_now": "truco de física; verano",
-   "send_to": "a quien tiene plantas",
-   "wow": "el agua no cae hasta soltar el pulgar",
+   "slug": "cubos-de-conexion",
+   "name": "Connecting Math Cubes – STEM Linking Cubes for Kids (20 mm)",
+   "url": "https://cults3d.com/en/3d-model/game/cubos-de-conexion",
+   "dl": 11,
+   "views": 2378,
+   "why_now": "regalo Navidad / Reyes 6/1",
+   "send_to": "padres, docentes",
+   "wow": "se encastran y arman figuras",
    "status": "pendiente"
   },
   {
@@ -47,6 +47,17 @@
    "status": "pendiente"
   },
   {
+   "slug": "cap-holder-soporte-para-gorra",
+   "name": "Cap Holder – Baseball Hat Display for Shops & Cap Collections",
+   "url": "https://cults3d.com/en/3d-model/tool/cap-holder-soporte-para-gorra",
+   "dl": 53,
+   "views": 5384,
+   "why_now": "más vendido (53); regalo para coleccionistas de gorras",
+   "send_to": "coleccionistas, tiendas",
+   "wow": "pared de gorras ordenadas",
+   "status": "pendiente"
+  },
+  {
    "slug": "puerco-espin-porta-palitos",
    "name": "Porcupine Toothpick Holder – Cute Toothpick Dispenser",
    "url": "https://cults3d.com/en/3d-model/home/puerco-espin-porta-palitos",
@@ -58,14 +69,14 @@
    "status": "pendiente"
   },
   {
-   "slug": "cubos-de-conexion",
-   "name": "Connecting Math Cubes – STEM Linking Cubes for Kids (20 mm)",
-   "url": "https://cults3d.com/en/3d-model/game/cubos-de-conexion",
-   "dl": 11,
-   "views": 2378,
-   "why_now": "Reyes 6/1",
-   "send_to": "padres, docentes",
-   "wow": "se encastran y arman figuras",
+   "slug": "regadora-de-vacio",
+   "name": "Vacuum Watering Can – Thumb-Controlled Plant Waterer",
+   "url": "https://cults3d.com/en/3d-model/home/regadora-de-vacio",
+   "dl": 3,
+   "views": 2776,
+   "why_now": "truco de física; verano",
+   "send_to": "a quien tiene plantas",
+   "wow": "el agua no cae hasta soltar el pulgar",
    "status": "pendiente"
   },
   {
@@ -99,17 +110,6 @@
    "why_now": "identidad AR; print-in-place (solo ES)",
    "send_to": "al que ceba mate",
    "wow": "la tapa con bisagra sale armada",
-   "status": "pendiente"
-  },
-  {
-   "slug": "cap-holder-soporte-para-gorra",
-   "name": "Cap Holder – Baseball Hat Display for Shops & Cap Collections",
-   "url": "https://cults3d.com/en/3d-model/tool/cap-holder-soporte-para-gorra",
-   "dl": 53,
-   "views": 5384,
-   "why_now": "más vendido (53)",
-   "send_to": "coleccionistas, tiendas",
-   "wow": "pared de gorras ordenadas",
    "status": "pendiente"
   },
   {
