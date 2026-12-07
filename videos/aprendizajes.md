@@ -82,3 +82,9 @@ Prueba propia:
   (manos con un cortador comercial verde y papel con acebo: video promocional ajeno). En las garras se borró la foto 1 (foto de stock de garras comerciales);
   la portada ahora es el render rojo del usuario. Copias de respaldo de lo borrado: solo en el scratchpad de la sesión del 7/12 (contenido ajeno, no va al repo).
 - Ojo: el cambio de portada también cambia el clic desde las grillas de Cults, así que la comparación del 21/12 mezcla dos efectos (portada + GIF).
+
+## Video 3 (perro, EN) publicado 7/12
+- Instagram Reel: media 17992357473088328, 2026-12-07 20:00:29 UTC, https://www.instagram.com/reel/DgpPxsNptj9/
+- TikTok y YouTube Short: Metricool 17:00 ART (a las 20:01 UTC seguían "Pending").
+- TikTok dino EN (7716541146025037063): 0 reproducciones a las ~6 h. Cuenta TikTok creada ~15 h antes del primer post, publicado por API: sospecha de retención por cuenta nueva. Comparar con el perro.
+- Corregido voseo ("Contame") en las descripciones ES de YouTube del perro, dino y cortador: la marca usa español neutro.
