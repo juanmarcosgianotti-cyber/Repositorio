@@ -39,7 +39,7 @@ Pipeline code: `.claude/skills/stl-explainer-video/gen/` (see SKILL.md, "Automat
     `METRICOOL_MCP_CREATE_SCHEDULED_POST`, **one post per network** (tailored text), `media` = the commit-pinned raw GitHub URL of the mp4.
     Metricool copies the file to static.metricool.com when scheduling, so `tmp_publish/` copies are no longer needed by Metricool afterwards.
     - TikTok: `providers [{"network":"tiktok"}]`, `text` = full caption (search HowItPrints, not "link in bio"),
-      `tiktokData {title: <hook line> (required), privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand true, isAigc true, autoAddMusic false}`.
+      `tiktokData {title: <hook line> (required by Metricool, not shown; TikTok shows `text` as the caption, verified 7/12), privacyOption PUBLIC_TO_EVERYONE, commercialContentOwnBrand true, isAigc true, autoAddMusic false}`.
     - YouTube: `providers [{"network":"youtube"}]`, `text` = description, `youtubeData {title, type "short", privacy "public",
       tags, category HOWTO_STYLE, madeForKids false, isAiGeneratedContent true}`.
     - Do not send `videoThumbnailUrl`/`videoCoverMilliseconds` (rejected on unverified YouTube channels).

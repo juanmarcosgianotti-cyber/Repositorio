@@ -60,3 +60,9 @@ Prueba propia:
 
 - Si al video 15 el promedio no llega a 1.000 vistas, se cambia el formato.
 - Si a los 30 días no hay ventas extra en Cults (línea de base del 6/12), se frena.
+
+## 7/12: TikTok y YouTube automáticos con Metricool
+- Metricool (Composio `metricool_mcp`, brand 8646730) publica en TikTok en público, sin auditoría propia. Primer post: dino EN, 7/12 09:40 ART,
+  https://www.tiktok.com/@how.it.prints/video/7716541146025037063. La descripción que aparece en TikTok es el campo `text` completo; `tiktokData.title` es obligatorio pero no se ve.
+- Metricool copia el video a su propio servidor al programar: los archivos de `tmp_publish/` se pueden borrar apenas se programa (si Instagram ya tiene su s3key).
+- Pendiente de comprobar: que YouTube no borre los Shorts subidos por Metricool (las 4 subidas directas por API del 7/12 terminaron como "Deleted video").
