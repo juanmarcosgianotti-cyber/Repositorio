@@ -1,0 +1,264 @@
+{
+ "slug": "cortador-para-papeles-en-rollo",
+ "name": "Wrapping Paper Cutter",
+ "cults_url": "https://cults3d.com/en/3d-model/tool/cortador-para-papeles-en-rollo",
+ "fps": 24,
+ "dur": 12.0,
+ "parts": [
+  {
+   "file": "cortador.stl",
+   "color": [
+    0.03,
+    0.32,
+    0.1
+   ],
+   "print_rot": [
+    90,
+    0,
+    0
+   ],
+   "hero_rot": [
+    90,
+    0,
+    0
+   ]
+  }
+ ],
+ "facts": {
+  "pieces": 1,
+  "length_mm": 120,
+  "fits_roll_mm": 70,
+  "layers": 600
+ },
+ "shots": {
+  "use": [
+   [
+    0.0,
+    3.0
+   ],
+   [
+    9.0,
+    12.0
+   ]
+  ],
+  "print": [
+   3.0,
+   6.4
+  ],
+  "hero": [
+   6.4,
+   9.0
+  ]
+ },
+ "use_module": "use.py",
+ "print": {
+  "lens": 50,
+  "az": [
+   -118,
+   -80
+  ],
+  "el": [
+   28,
+   20
+  ]
+ },
+ "hero": {
+  "bg": [
+   0.09,
+   0.012,
+   0.018
+  ],
+  "accent": [
+   1.0,
+   0.72,
+   0.3
+  ],
+  "spin_deg": 80,
+  "el": 14,
+  "lens": 60,
+  "rot0": -40,
+  "use_module_hooks": true
+ },
+ "segments": [
+  {
+   "t": [
+    0.0,
+    3.0
+   ],
+   "src": "render",
+   "tag": "3D RENDER"
+  },
+  {
+   "t": [
+    3.0,
+    6.4
+   ],
+   "src": "render",
+   "tag": "3D RENDER"
+  },
+  {
+   "t": [
+    6.4,
+    9.0
+   ],
+   "src": "render",
+   "tag": "3D RENDER"
+  },
+  {
+   "t": [
+    9.0,
+    12.0
+   ],
+   "src": "render",
+   "tag": "3D RENDER"
+  }
+ ],
+ "lang": {
+  "en": {
+   "voice": "en-US-AvaNeural",
+   "vo": [
+    {
+     "t": 0.1,
+     "slot": 2.7,
+     "text": "Still cutting wrapping paper with scissors?"
+    },
+    {
+     "t": 3.15,
+     "slot": 3.0,
+     "text": "This sleeve prints in one piece."
+    },
+    {
+     "t": 6.5,
+     "slot": 2.4,
+     "text": "Clip in a regular cutter blade,"
+    },
+    {
+     "t": 9.05,
+     "slot": 2.85,
+     "text": "slide it, and it cuts dead straight."
+    }
+   ],
+   "hook": [
+    "STILL CUTTING",
+    "WITH SCISSORS?"
+   ],
+   "print_label": "PRINTS IN ONE PIECE",
+   "labels": [
+    {
+     "t": [
+      6.55,
+      8.95
+     ],
+     "text": "REGULAR CUTTER BLADE",
+     "anchor": "holder"
+    }
+   ],
+   "facts_label": {
+    "t": [
+     7.2,
+     8.95
+    ],
+    "text": "FITS ROLLS UP TO 70 MM"
+   },
+   "question": [
+    "WHO WOULD YOU",
+    "GIFT THIS TO?"
+   ],
+   "cta": [
+    "STL FILE ON CULTS3D",
+    "SEARCH: HOWITPRINTS"
+   ],
+   "cta_t": 10.6,
+   "replace": {
+    "Cults": "CULTS3D"
+   }
+  },
+  "es": {
+   "voice": "es-MX-DaliaNeural",
+   "vo": [
+    {
+     "t": 0.1,
+     "slot": 2.75,
+     "text": "¿Todavía cortas el papel de regalo con tijera?"
+    },
+    {
+     "t": 3.15,
+     "slot": 3.0,
+     "text": "Esta funda se imprime en una sola pieza."
+    },
+    {
+     "t": 6.5,
+     "slot": 2.4,
+     "text": "Le pones una hoja de cúter común,"
+    },
+    {
+     "t": 9.05,
+     "slot": 2.85,
+     "text": "la deslizas, y corta derechito."
+    }
+   ],
+   "hook": [
+    "¿TODAVÍA CORTAS",
+    "CON TIJERA?"
+   ],
+   "print_label": "UNA SOLA PIEZA",
+   "labels": [
+    {
+     "t": [
+      6.55,
+      8.95
+     ],
+     "text": "HOJA DE CÚTER COMÚN",
+     "anchor": "holder"
+    }
+   ],
+   "facts_label": {
+    "t": [
+     7.2,
+     8.95
+    ],
+    "text": "PARA ROLLOS DE HASTA 70 MM"
+   },
+   "question": [
+    "¿A QUIÉN SE LO",
+    "REGALARÍAS?"
+   ],
+   "cta": [
+    "ARCHIVO STL EN CULTS3D",
+    "BUSCA: HOWITPRINTS"
+   ],
+   "cta_t": 10.6,
+   "replace": {}
+  }
+ },
+ "music": {
+  "jingle": true,
+  "duck": 0.74
+ },
+ "sfx": [
+  {
+   "kind": "slice",
+   "t": [
+    0.05,
+    2.95
+   ],
+   "g": 0.16
+  },
+  {
+   "kind": "slice",
+   "t": [
+    9.05,
+    10.45
+   ],
+   "g": 0.2
+  },
+  {
+   "kind": "whoosh",
+   "t": 10.5,
+   "d": 0.5,
+   "f0": 2200,
+   "f1": 600,
+   "g": 0.28
+  }
+ ]
+}

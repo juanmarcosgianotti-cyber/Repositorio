@@ -1,6 +1,6 @@
 ---
 name: stl-explainer-video
-description: Make a realistic vertical (9:16) explainer short for a 3D-printable design from its own STL: Blender Cycles render of the print (nozzle cam, layer timelapse with infill, plate flex and pop-off), the finished part in use on a desk, an AI voiceover (Kokoro, Apache-2.0), word-by-word captions (faster-whisper timings), procedural music and SFX, mixed and encoded for TikTok/Reels/Shorts. Use when asked for a promo, social or "how it works" video of an STL or a Cults3D listing.
+description: Make a realistic vertical (9:16) explainer short for a 3D-printable design from its own STL: Blender Cycles render of the print (layer timelapse with a solid cut face), a hero turntable and an optional product-specific "use" shot, an AI voiceover in English and Spanish (Microsoft neural voices via edge-tts), word-by-word captions (faster-whisper timings), procedural music and SFX, loudness-normalised and encoded for TikTok/Reels/Shorts, with automatic QA. Recipe-driven (gen/) so a scheduled run can produce one design per run from the Cults3D catalogue. Use when asked for a promo, social or "how it works" video of an STL or a Cults3D listing, or for the scheduled HowItPrints video run.
 ---
 
 # STL explainer video (TikTok / Reels / Shorts)
@@ -55,3 +55,30 @@ cp <skill>/scripts/*.py v2/
   - payoff before 12 s;
   - narration timed to the action (Mayer temporal contiguity);
   - the active word highlighted (signaling).
+
+
+## Automatic pipeline (`gen/`, recipe-driven) — use this for new videos
+Everything a video needs lives in `videos/recetas/<slug>/recipe.json` (+ optional `use.py`); the run procedure is
+`videos/RUNBOOK.md`, the queue `videos/cola.json`, the content rules `videos/viralidad_y_automatizacion.md`.
+STL and photos sit next to the recipe but are gitignored (public repo, paid files): re-download them from the Cults API.
+
+| Script | What it does |
+|---|---|
+| `setup.sh` | venv at `~/.hip/venv`: bpy, faster-whisper, edge-tts, soundfile, pillow; `libegl1` |
+| `gscene.py RECIPE --shot print\|hero\|use` | Blender Cycles. **print**: the STL(s) laid out on a PEI sheet, a clip plane rises layer by layer (back faces shaded as a flat infill cap), parked hot end, orbiting camera, writes `meta_print.json` (layer per frame). **hero**: turntable on a coloured sweep, part shown in `hero_rot` while layer lines stay on the print axis. **use**: `use.py` builds and animates it (`ctx.animate(f, t)` runs each frame, `ctx.anchors[name] = fn` gets projected to `proj_<shot>.json` for labels) |
+| `render_all.sh DIR WORK` | all shots at 60 % / 14 samples |
+| `gvoice.py RECIPE en\|es` | edge-tts (rate fitted to each line's slot) + whisper words; pads 0.5 s so whisper doesn't hallucinate on hot starts |
+| `gaudio.py RECIPE LANG` | ukulele groove (+ `music.jingle` sleigh bells), whooshes on every cut, steppers in the print, bloops on labels, ding on CTA, recipe `sfx` events, ducking, −14.5 LUFS |
+| `gcompose.py RECIPE LANG OUT` | tags (3D RENDER / RENDER 3D), hook, layer counter, labels + leaders from anchors, facts, question, CTA, captions, whip-blur cuts, blur on the loop seam; `src: photo` segments fit a photo/GIF over a blurred cover |
+| `qa.py RECIPE LANG OUT` | duration, LUFS window, whisper on the final mix vs script (≥ 0.75), dark/frozen frames, contact sheet; exit 1 on failure |
+
+Recipe essentials: `parts[].file/color/print_rot/hero_rot` (Euler XYZ degrees on the raw STL), `shots` (seconds),
+`segments` (what the compositor shows when), `lang.<l>.vo[]` (`t`, `slot`, `text`), `hook`, `print_label`, `labels`,
+`facts_label`, `question`, `cta`, `cta_t`. Timing of the cutter recipe: use 0–3 s, print 3–6.4 s, hero 6.4–9 s, use 9–12 s.
+
+### Lessons from the generic build (Dec 2026)
+- Strip/plane winding decides which side is the back face: a sheet built with rows going −Y needs faces `(a, a+NX, a+NX+1, a+1)` to face up.
+- Transparent clip needs `transparent_max_bounces ≥ 8`, otherwise far walls of a thin part go black.
+- Whisper `small` invents "Thanks for watching!" on clips that start without silence: pad 0.5 s and subtract it.
+- Composio workbench cells die after ~60 s of MCP wait: run long downloads with `nohup` in `COMPOSIO_REMOTE_BASH_TOOL`.
+- Cults API returns signed `fileUrl`s for the owner's own files: no need to ask the user for STLs.

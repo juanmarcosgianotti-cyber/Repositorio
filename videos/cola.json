@@ -1,0 +1,349 @@
+{
+ "updated": "2026-12-07",
+ "rules": "Siguiente = primer 'pendiente' (saltar 'en espera'). Al publicar: status='publicado', fechas y métricas en aprendizajes.md.",
+ "queue": [
+  {
+   "slug": "cortador-para-papeles-en-rollo",
+   "name": "Wrapping Paper Cutter – Gift Wrap Roll Cutter for Christmas",
+   "url": "https://cults3d.com/en/3d-model/tool/cortador-para-papeles-en-rollo",
+   "dl": 11,
+   "views": 4093,
+   "why_now": "Navidad: publicar antes del 12/12",
+   "send_to": "al que envuelve torcido",
+   "wow": "corte recto en un deslizamiento",
+   "status": "en producción"
+  },
+  {
+   "slug": "garras-de-oso-meat-claws",
+   "name": "Meat Claws – Bear Claw Meat Shredder for BBQ & Pulled Pork",
+   "url": "https://cults3d.com/en/3d-model/home/garras-de-oso-meat-claws",
+   "dl": 24,
+   "views": 4401,
+   "why_now": "asados de fin de año / verano sur",
+   "send_to": "al asador",
+   "wow": "desmenuza en segundos",
+   "status": "pendiente"
+  },
+  {
+   "slug": "regadora-de-vacio",
+   "name": "Vacuum Watering Can – Thumb-Controlled Plant Waterer",
+   "url": "https://cults3d.com/en/3d-model/home/regadora-de-vacio",
+   "dl": 3,
+   "views": 2776,
+   "why_now": "truco de física; verano",
+   "send_to": "a quien tiene plantas",
+   "wow": "el agua no cae hasta soltar el pulgar",
+   "status": "pendiente"
+  },
+  {
+   "slug": "lapiz-misterioso",
+   "name": "Secret Compartment Pencil – Hidden Stash with Screw-Off Eraser",
+   "url": "https://cults3d.com/en/3d-model/various/lapiz-misterioso",
+   "dl": 4,
+   "views": 2741,
+   "why_now": "revelación; regalo",
+   "send_to": "estudiantes, amigos",
+   "wow": "la goma se desenrosca: escondite",
+   "status": "pendiente"
+  },
+  {
+   "slug": "puerco-espin-porta-palitos",
+   "name": "Porcupine Toothpick Holder – Cute Toothpick Dispenser",
+   "url": "https://cults3d.com/en/3d-model/home/puerco-espin-porta-palitos",
+   "dl": 3,
+   "views": 1544,
+   "why_now": "gracioso; regalo",
+   "send_to": "a cualquiera",
+   "wow": "los palillos son las púas",
+   "status": "pendiente"
+  },
+  {
+   "slug": "cubos-de-conexion",
+   "name": "Connecting Math Cubes – STEM Linking Cubes for Kids (20 mm)",
+   "url": "https://cults3d.com/en/3d-model/game/cubos-de-conexion",
+   "dl": 11,
+   "views": 2378,
+   "why_now": "Reyes 6/1",
+   "send_to": "padres, docentes",
+   "wow": "se encastran y arman figuras",
+   "status": "pendiente"
+  },
+  {
+   "slug": "soporte-de-botella-para-cinturon-o-mochila",
+   "name": "Bottle Belt Clip – Hang a Water or Soda Bottle from Belt or Backpack",
+   "url": "https://cults3d.com/en/3d-model/various/soporte-de-botella-para-cinturon-o-mochila",
+   "dl": 6,
+   "views": 2220,
+   "why_now": "más me gusta (24); verano",
+   "send_to": "camping, bici",
+   "wow": "clic y queda colgada",
+   "status": "pendiente"
+  },
+  {
+   "slug": "silbato-whistle-80db",
+   "name": "Emergency Whistle – Loud 80 dB Survival Whistle for Keychains",
+   "url": "https://cults3d.com/en/3d-model/various/silbato-whistle-80db",
+   "dl": 8,
+   "views": 1836,
+   "why_now": "verano, camping",
+   "send_to": "padres, scouts",
+   "wow": "el sonido",
+   "status": "pendiente"
+  },
+  {
+   "slug": "yerbera-para-frascos",
+   "name": "Yerba Mate Jar Lid (Yerbera) – Print-in-Place Pour Spout, 4 Sizes",
+   "url": "https://cults3d.com/en/3d-model/home/yerbera-para-frascos",
+   "dl": 10,
+   "views": 1114,
+   "why_now": "identidad AR; print-in-place (solo ES)",
+   "send_to": "al que ceba mate",
+   "wow": "la tapa con bisagra sale armada",
+   "status": "pendiente"
+  },
+  {
+   "slug": "cap-holder-soporte-para-gorra",
+   "name": "Cap Holder – Baseball Hat Display for Shops & Cap Collections",
+   "url": "https://cults3d.com/en/3d-model/tool/cap-holder-soporte-para-gorra",
+   "dl": 53,
+   "views": 5384,
+   "why_now": "más vendido (53)",
+   "send_to": "coleccionistas, tiendas",
+   "wow": "pared de gorras ordenadas",
+   "status": "pendiente"
+  },
+  {
+   "slug": "soporte-para-mangueras-de-jardin-support-for-garden-hoses",
+   "name": "Wall-Mounted Garden Hose Holder – Hose Hanger, No Supports",
+   "url": "https://cults3d.com/en/3d-model/home/soporte-para-mangueras-de-jardin-support-for-garden-hoses",
+   "dl": 23,
+   "views": 6212,
+   "why_now": "más visto (6.212); verano",
+   "send_to": "jardín",
+   "wow": "sin soportes",
+   "status": "pendiente"
+  },
+  {
+   "slug": "gotero-para-mangueras-de-riego",
+   "name": "Screw-In Hose Sprinkler / Drip Emitter – DIY Garden Irrigation",
+   "url": "https://cults3d.com/en/3d-model/home/gotero-para-mangueras-de-riego",
+   "dl": 10,
+   "views": 2603,
+   "why_now": "verano",
+   "send_to": "jardín",
+   "wow": "agujero, rosca y riega",
+   "status": "pendiente"
+  },
+  {
+   "slug": "tapas-de-frascos-para-bebidas-juangianotti",
+   "name": "Emoji Jar Lids with Straw Hole – Turn Jam Jars into Drinking Cups",
+   "url": "https://cults3d.com/en/3d-model/home/tapas-de-frascos-para-bebidas-juangianotti",
+   "dl": 4,
+   "views": 1975,
+   "why_now": "verano, chicos",
+   "send_to": "padres",
+   "wow": "frasco de mermelada → vaso",
+   "status": "pendiente"
+  },
+  {
+   "slug": "contenedor-de-protecciones-dentales-mouthguard-case",
+   "name": "Mouthguard Case – Ventilated Sports Mouth Guard Box (2 Sizes)",
+   "url": "https://cults3d.com/en/3d-model/tool/contenedor-de-protecciones-dentales-mouthguard-case",
+   "dl": 26,
+   "views": 4322,
+   "why_now": "deportes (rugby)",
+   "send_to": "deportistas",
+   "wow": "ventilado; bisagra con filamento",
+   "status": "pendiente"
+  },
+  {
+   "slug": "pinza-para-bolsas-juangianotti",
+   "name": "Spring Bag Clip – Food Bag Sealer Clip",
+   "url": "https://cults3d.com/en/3d-model/home/pinza-para-bolsas-juangianotti",
+   "dl": 4,
+   "views": 2094,
+   "why_now": "cocina",
+   "send_to": "cualquiera",
+   "wow": "resorte que cierra fuerte",
+   "status": "pendiente"
+  },
+  {
+   "slug": "dosificador-para-mangueras-de-agua",
+   "name": "Hose-End Sprayer – Venturi Dispenser for Soap & Fertilizer",
+   "url": "https://cults3d.com/en/3d-model/home/dosificador-para-mangueras-de-agua",
+   "dl": 4,
+   "views": 1182,
+   "why_now": "jardín, lavar el auto",
+   "send_to": "jardín",
+   "wow": "venturi: espuma",
+   "status": "pendiente"
+  },
+  {
+   "slug": "pata-silla-de-camping-leg-camping-chair",
+   "name": "Camping Chair Foot – Replacement Leg Cap (54 mm)",
+   "url": "https://cults3d.com/en/3d-model/various/pata-silla-de-camping-leg-camping-chair",
+   "dl": 7,
+   "views": 2357,
+   "why_now": "reparación; verano",
+   "send_to": "camping",
+   "wow": "¿se rompió? imprimilo",
+   "status": "pendiente"
+  },
+  {
+   "slug": "cabeza-mariposa-m6",
+   "name": "Wing Knob for Hex Bolts – Tool-Free Thumb Screw Head (8–12 mm)",
+   "url": "https://cults3d.com/en/3d-model/tool/cabeza-mariposa-m6",
+   "dl": 2,
+   "views": 1106,
+   "why_now": "makers",
+   "send_to": "talleres",
+   "wow": "bulón → tornillo a mano",
+   "status": "pendiente"
+  },
+  {
+   "slug": "enrrollador-de-vendas",
+   "name": "Bandage Roller – Elastic Bandage Winder (70 & 130 mm)",
+   "url": "https://cults3d.com/en/3d-model/tool/enrrollador-de-vendas",
+   "dl": 10,
+   "views": 2099,
+   "why_now": "nicho salud",
+   "send_to": "kinesiólogos",
+   "wow": "enrolla parejo",
+   "status": "pendiente"
+  },
+  {
+   "slug": "soporte-para-utensilios-de-cocina",
+   "name": "Spoon Rest & Utensil Holder with Drip Tray",
+   "url": "https://cults3d.com/en/3d-model/home/soporte-para-utensilios-de-cocina",
+   "dl": 3,
+   "views": 472,
+   "why_now": "cocina",
+   "send_to": "",
+   "wow": "",
+   "status": "pendiente"
+  },
+  {
+   "slug": "recipiente-juangianotti",
+   "name": "Test Tube Container 60 ml – Closes with a Standard Bottle Cap",
+   "url": "https://cults3d.com/en/3d-model/home/recipiente-juangianotti",
+   "dl": 5,
+   "views": 1941,
+   "why_now": "reutiliza tapas",
+   "send_to": "",
+   "wow": "",
+   "status": "pendiente"
+  },
+  {
+   "slug": "tapa-plastica",
+   "name": "Reusable Cap for Glass Bottles – Screw-On Bottle Lid",
+   "url": "https://cults3d.com/en/3d-model/home/tapa-plastica",
+   "dl": 2,
+   "views": 1304,
+   "why_now": "reutiliza botellas",
+   "send_to": "",
+   "wow": "",
+   "status": "pendiente"
+  },
+  {
+   "slug": "soporte-cargador-juangianotti-2",
+   "name": "Charger Support",
+   "url": "https://cults3d.com/en/3d-model/gadget/soporte-cargador-juangianotti-2",
+   "dl": 2,
+   "views": 2848,
+   "why_now": "escritorio",
+   "send_to": "",
+   "wow": "",
+   "status": "pendiente"
+  },
+  {
+   "slug": "gancho-de-cortinas",
+   "name": "Curtain Rod Hook – Small, Discreet Curtain Bracket",
+   "url": "https://cults3d.com/en/3d-model/home/gancho-de-cortinas",
+   "dl": 0,
+   "views": 1155,
+   "why_now": "repuesto",
+   "send_to": "",
+   "wow": "",
+   "status": "pendiente"
+  },
+  {
+   "slug": "caja-ataud",
+   "name": "Coffin Box – Gothic Halloween Trinket & Keepsake Box",
+   "url": "https://cults3d.com/en/3d-model/home/caja-ataud",
+   "dl": 34,
+   "views": 1936,
+   "why_now": "HALLOWEEN: no antes de oct-2027",
+   "send_to": "",
+   "wow": "",
+   "status": "en espera"
+  }
+ ],
+ "done": [
+  {
+   "slug": "juguete-interactivo-para-perros",
+   "status": "publicado 7/12 (EN) y 8/12 (ES)"
+  },
+  {
+   "slug": "soporte-para-celular-cell-phone-holder-juangianotti",
+   "status": "publicado 6/12 (EN); ES el 13/12"
+  }
+ ],
+ "excluded": [
+  {
+   "slug": "soporte-para-varitas-de-harry-potter",
+   "why": "marca de terceros (Warner)"
+  },
+  {
+   "slug": "escondite-secreto-mario-bros",
+   "why": "marca de terceros (Nintendo)"
+  },
+  {
+   "slug": "hucha-mario-bros-juangianotti",
+   "why": "marca de terceros (Nintendo)"
+  },
+  {
+   "slug": "conejo-pascuas-funko",
+   "why": "marca de terceros (Funko)"
+  },
+  {
+   "slug": "logo-toyota-juangianotti",
+   "why": "marca de terceros"
+  },
+  {
+   "slug": "logo-mercedes-benz-juangianotti",
+   "why": "marca de terceros"
+  },
+  {
+   "slug": "logo-volkswagen-juangianotti",
+   "why": "marca de terceros"
+  },
+  {
+   "slug": "identificador-de-recamara-libre-irl",
+   "why": "accesorio de arma: políticas de Meta/TikTok"
+  },
+  {
+   "slug": "contenedor-lata-coca-cola-navidad-juangianotti-175b",
+   "why": "marca de terceros (Coca-Cola)"
+  },
+  {
+   "slug": "contenedor-lata-coca-cola-navidad-juangianotti-3",
+   "why": "marca de terceros (Coca-Cola)"
+  },
+  {
+   "slug": "contenedor-lata-coca-cola-navidad-juangianotti-2",
+   "why": "marca de terceros (Coca-Cola)"
+  },
+  {
+   "slug": "contenedor-lata-coca-cola-navidad-juangianotti",
+   "why": "marca de terceros (Coca-Cola)"
+  },
+  {
+   "slug": "contenedor-lata-coca-cola-navidad",
+   "why": "marca de terceros (Coca-Cola)"
+  },
+  {
+   "slug": "contenedor-lata-coca-cola-juangianotti",
+   "why": "marca de terceros (Coca-Cola)"
+  }
+ ]
+}

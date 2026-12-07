@@ -1,0 +1,62 @@
+# Aprendizajes de las publicaciones (se actualiza con cada medición)
+
+## Video 1: soporte dino para celular (17,6 s)
+
+Publicado el 6/12 a las 22:06 UTC.
+
+### Instagram, a las ~6,5 h de publicado
+
+| Métrica | Valor | Lectura |
+|---|---|---|
+| Reproducciones | 1.747 | Muy bueno para una cuenta con 0 seguidores: Instagram lo está mostrando a no seguidores |
+| Cuentas alcanzadas | 1.464 | |
+| Se van en los primeros 3 s | 28,1% | **El gancho funciona:** 7 de cada 10 siguen mirando |
+| Tiempo medio de visionado | 9,0 s de 17,6 s (51%) | **El video es largo:** el promedio se va cerca del corte de impresora a escritorio (9,2 s) |
+| Me gusta / guardados / compartidos / comentarios | 8 / 1 / 0 / 0 | **Interacción muy baja, 0,6%.** Un soporte de celular no es algo que la gente comparta |
+
+### A las ~12,7 h (7/12, 10:47 UTC)
+
+| Plataforma | Vistas | Me gusta | Comentarios | Lectura |
+|---|---|---|---|---|
+| Instagram | 1.750 (+3 desde las 6,5 h) | 8 | 0 | Saltean el 28,1%; miran 9,1 s en promedio. **Se frenó:** Instagram dejó de empujarlo tras la primera tanda. |
+| YouTube Shorts | 1.367 | 7 | 1 | Sigue sumando, cerca de Instagram. |
+
+### Decisiones para el video 2
+
+1. **11–12 s en vez de 17,6 s**, con la explicación completa antes del segundo 6.
+2. **Mismo tipo de gancho:** pregunta en pantalla desde el cuadro 0, que es lo que retuvo al 72%.
+3. **Un producto que se comparte:** un juguete para perros, con imagen real de un perro usándolo.
+4. **Pregunta al final para disparar comentarios:** "WOULD YOUR DOG LOVE THIS?".
+5. **Llamado a la acción que funciona en las tres plataformas:** "SEARCH: HowItPrints" en pantalla, en vez de "link in bio". En los Shorts de YouTube los links no se pueden tocar, y en TikTok el link en la bio exige cuenta de empresa o 1.000 seguidores.
+6. **Final que empalma con el principio:** termina con el mismo perro lamiendo que el arranque, para que el video se repita en loop.
+
+## Video 2: juguete lamedor para perros (12,25 s)
+
+Programado para el lunes 7/12 a las 20:00 UTC (15:00 ET, 17:00 en Argentina) en Instagram y YouTube. En TikTok lo publica el usuario a la misma hora; el dino sale en TikTok el martes a la misma hora.
+
+Métricas a comparar con el video 1:
+- porcentaje que se va en los primeros 3 s;
+- porcentaje del video que se mira en promedio;
+- cantidad de compartidos y de comentarios.
+
+## Horario de publicación
+
+Los estudios se contradicen. Para Reels, Later dice medianoche y Buffer dice jueves 9:00 o miércoles 12:00 y 18:00. Sprout dice tardes de semana, y Adobe dice sábado. En TikTok, Buffer pone el sábado y las noches; Sprout, martes a jueves de 14 a 18. En Shorts, Buffer y CoSchedule ponen el viernes de 14 a 19.
+
+Con una cuenta casi sin seguidores, la hora pesa poco. Lo que decide el alcance es cuánto retiene el video en la primera tanda de prueba. La hora solo tiene que evitar que esa tanda caiga cuando la audiencia duerme.
+
+Regla actual:
+- Tarde de semana en EE.UU., entre las 15:00 y las 18:00 ET.
+- A esa hora, Brasil y Argentina están a la tarde o a la noche y Alemania a la noche.
+- Video 1: domingo, 17:06 ET.
+- Video 2: lunes, 15:00 ET.
+
+Prueba propia:
+- Alternar 15:00 y 18:00 ET en los próximos videos.
+- Comparar las vistas a las 24 h por franja.
+- Con 6 videos, quedarse con la mejor.
+
+## Criterios (sin cambios)
+
+- Si al video 15 el promedio no llega a 1.000 vistas, se cambia el formato.
+- Si a los 30 días no hay ventas extra en Cults (línea de base del 6/12), se frena.
