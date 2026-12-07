@@ -66,3 +66,11 @@ Prueba propia:
   https://www.tiktok.com/@how.it.prints/video/7716541146025037063. La descripción que aparece en TikTok es el campo `text` completo; `tiktokData.title` es obligatorio pero no se ve.
 - Metricool copia el video a su propio servidor al programar: los archivos de `tmp_publish/` se pueden borrar apenas se programa (si Instagram ya tiene su s3key).
 - Pendiente de comprobar: que YouTube no borre los Shorts subidos por Metricool (las 4 subidas directas por API del 7/12 terminaron como "Deleted video").
+
+## Métricas al 7/12 13:15 UTC (dino EN, ~15 h publicado)
+- Instagram Reel (6/12 22:08 UTC): alcance 1.466, reproducciones 1.758, 8 me gusta, 2 guardados, 0 compartidos, 0 comentarios,
+  tiempo medio de visualización 9,1 s de 17,6 s (52 %). Cuenta con 1 seguidor: casi todo el alcance es de no seguidores.
+- YouTube Short (6/12 22:07 UTC): 1.437 vistas, 7 me gusta, 1 comentario.
+- TikTok (7/12 12:40 UTC, por Metricool): recién publicado, medir el 8/12.
+- Lectura: 0 compartidos es la señal floja. Los próximos guiones tienen que dar una razón para mandárselo a alguien
+  (pregunta tipo "¿a quién se lo regalarías?" / "¿quién es el asador de la familia?"), y el video tiene que ser más corto que 17 s (el perro y el cortador duran 12 s).
