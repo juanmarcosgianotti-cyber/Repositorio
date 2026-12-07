@@ -78,4 +78,7 @@ Prueba propia:
 ## 7/12: GIF del render en la publicación de Cults (experimento de conversión)
 - Cortador: GIF 460×460 (uso + vuelta 360°, 5,9 MB) agregado como imagen 2 con `createIllustration`; Cults lo copia a su servidor.
 - Línea de base al 7/12: 4.093 vistas, 11 descargas (0,27 %). Medir vistas/descargas el 21/12 y comparar con el ritmo previo.
-- La portada sigue siendo el GIF "Video sin título – Clipchamp" del usuario: parece un video promocional de un producto comercial. No se tocó; se le recomendó cambiarlo.
+- 7/12, con el OK del usuario ("hacé lo correcto"): el GIF nuevo pasó a ser la portada del cortador y se borró el GIF "Video sin título – Clipchamp"
+  (manos con un cortador comercial verde y papel con acebo: video promocional ajeno). En las garras se borró la foto 1 (foto de stock de garras comerciales);
+  la portada ahora es el render rojo del usuario. Copias de respaldo de lo borrado: solo en el scratchpad de la sesión del 7/12 (contenido ajeno, no va al repo).
+- Ojo: el cambio de portada también cambia el clic desde las grillas de Cults, así que la comparación del 21/12 mezcla dos efectos (portada + GIF).
