@@ -25,6 +25,22 @@
    }
   },
   {
+   "slug": "escondite-secreto-mario-bros",
+   "name": "Hongo escondite (versión contenedor)",
+   "note": "nunca escribir el nombre de la franquicia; no usar el link de la ficha (el slug lo incluye)",
+   "status": "programado",
+   "programado": {
+    "instagram": [
+     "2026-12-11T20:00Z EN",
+     "2026-12-12T23:00Z ES"
+    ],
+    "tiktok_youtube_metricool": [
+     "2026-12-11 17:00 ART EN (458381101, 458381147)",
+     "2026-12-12 20:00 ART ES (458381250, 458381301)"
+    ]
+   }
+  },
+  {
    "slug": "garras-de-oso-meat-claws",
    "name": "Meat Claws – Bear Claw Meat Shredder for BBQ & Pulled Pork",
    "url": "https://cults3d.com/en/3d-model/home/garras-de-oso-meat-claws",
