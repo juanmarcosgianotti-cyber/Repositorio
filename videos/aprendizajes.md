@@ -92,3 +92,4 @@ Prueba propia:
   - TikTok perro EN: https://www.tiktok.com/@how.it.prints/video/7716667667561598228
   - Short perro EN: https://www.youtube.com/shorts/TYweJcLTHTk
 - YouTube verificado por teléfono el 7/12 (links clicables). La API de YouTube vía Composio se quedó sin cupo diario el 7/12 (se renueva 08:00 UTC).
+- 7/12 21:36 UTC: TikTok dino (9 h) y perro (1,5 h) en 0 reproducciones, 0 seguidores. Diagnóstico: la cuenta, no el contenido. Los 6 TikTok programados en Metricool pasaron a borrador (draft) hasta que el usuario revise el estado de la cuenta en la app. Short duplicado del perro: OaT3bdJ3pZM (borrar).
