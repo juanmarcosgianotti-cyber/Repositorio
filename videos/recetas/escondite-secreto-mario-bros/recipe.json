@@ -1,0 +1,313 @@
+{
+ "slug": "escondite-secreto-mario-bros",
+ "name": "Mushroom Secret Stash",
+ "cults_url": "https://cults3d.com/en/3d-model/home/escondite-secreto-mario-bros",
+ "fps": 24,
+ "dur": 12.0,
+ "parts": [
+  {
+   "file": "base.stl",
+   "color": [
+    0.78,
+    0.6,
+    0.36
+   ],
+   "print_rot": [
+    90,
+    0,
+    0
+   ],
+   "hero_rot": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "file": "cabeza.stl",
+   "color": [
+    0.62,
+    0.012,
+    0.01
+   ],
+   "print_rot": [
+    90,
+    0,
+    0
+   ],
+   "hero_rot": [
+    90,
+    0,
+    0
+   ]
+  }
+ ],
+ "facts": {
+  "pieces": 2,
+  "size_mm": [
+   115,
+   115,
+   133
+  ]
+ },
+ "shots": {
+  "use": [
+   [
+    0.0,
+    3.0
+   ],
+   [
+    9.0,
+    12.0
+   ]
+  ],
+  "print": [
+   3.0,
+   6.4
+  ],
+  "hero": [
+   6.4,
+   9.0
+  ]
+ },
+ "use_module": "use.py",
+ "print": {
+  "lens": 50,
+  "az": [
+   -118,
+   -80
+  ],
+  "el": [
+   26,
+   20
+  ]
+ },
+ "hero": {
+  "bg": [
+   0.02,
+   0.03,
+   0.07
+  ],
+  "accent": [
+   1.0,
+   0.78,
+   0.3
+  ],
+  "spin_deg": 80,
+  "el": 14,
+  "lens": 60,
+  "rot0": -130,
+  "use_module_hooks": true
+ },
+ "segments": [
+  {
+   "t": [
+    0.0,
+    3.0
+   ],
+   "src": "render",
+   "tag": "3D RENDER"
+  },
+  {
+   "t": [
+    3.0,
+    6.4
+   ],
+   "src": "render",
+   "tag": "3D RENDER"
+  },
+  {
+   "t": [
+    6.4,
+    9.0
+   ],
+   "src": "render",
+   "tag": "3D RENDER"
+  },
+  {
+   "t": [
+    9.0,
+    12.0
+   ],
+   "src": "render",
+   "tag": "3D RENDER"
+  }
+ ],
+ "lang": {
+  "en": {
+   "voice": "en-US-AvaNeural",
+   "vo": [
+    {
+     "t": 0.1,
+     "slot": 2.7,
+     "text": "Nobody looks inside a mushroom."
+    },
+    {
+     "t": 3.15,
+     "slot": 3.0,
+     "text": "It prints in two parts."
+    },
+    {
+     "t": 6.5,
+     "slot": 2.4,
+     "text": "The cap screws on tight,"
+    },
+    {
+     "t": 9.05,
+     "slot": 2.85,
+     "text": "and your cash stays hidden."
+    }
+   ],
+   "hook": [
+    "WHERE DO YOU",
+    "HIDE YOUR CASH?"
+   ],
+   "print_label": "PRINTS IN 2 PARTS",
+   "labels": [
+    {
+     "t": [
+      6.55,
+      8.95
+     ],
+     "text": "SCREW-ON CAP",
+     "anchor": "thread"
+    }
+   ],
+   "facts_label": {
+    "t": [
+     7.2,
+     8.95
+    ],
+    "text": "115 × 133 MM"
+   },
+   "question": [
+    "WHAT WOULD YOU",
+    "HIDE IN HERE?"
+   ],
+   "cta": [
+    "STL FILE ON CULTS3D",
+    "SEARCH: HOWITPRINTS"
+   ],
+   "cta_t": 10.6,
+   "replace": {
+    "Cults": "CULTS3D"
+   }
+  },
+  "es": {
+   "voice": "es-MX-DaliaNeural",
+   "vo": [
+    {
+     "t": 0.1,
+     "slot": 2.75,
+     "text": "Nadie busca adentro de un hongo."
+    },
+    {
+     "t": 3.15,
+     "slot": 3.0,
+     "text": "Se imprime en dos partes."
+    },
+    {
+     "t": 6.5,
+     "slot": 2.4,
+     "text": "Se cierra a rosca,"
+    },
+    {
+     "t": 9.05,
+     "slot": 2.85,
+     "text": "y tu dinero queda escondido."
+    }
+   ],
+   "hook": [
+    "¿DÓNDE ESCONDES",
+    "TU DINERO?"
+   ],
+   "print_label": "DOS PIEZAS",
+   "labels": [
+    {
+     "t": [
+      6.55,
+      8.95
+     ],
+     "text": "TAPA A ROSCA",
+     "anchor": "thread"
+    }
+   ],
+   "facts_label": {
+    "t": [
+     7.2,
+     8.95
+    ],
+    "text": "115 × 133 MM"
+   },
+   "question": [
+    "¿QUÉ ESCONDERÍAS",
+    "AQUÍ DENTRO?"
+   ],
+   "cta": [
+    "ARCHIVO STL EN CULTS3D",
+    "BUSCA: HOWITPRINTS"
+   ],
+   "cta_t": 10.6,
+   "replace": {}
+  }
+ },
+ "music": {
+  "jingle": false,
+  "duck": 0.74
+ },
+ "sfx": [
+  {
+   "kind": "tick",
+   "t": 0.5,
+   "f": 1800,
+   "g": 0.18
+  },
+  {
+   "kind": "tick",
+   "t": 0.9,
+   "f": 1900,
+   "g": 0.16
+  },
+  {
+   "kind": "tick",
+   "t": 1.3,
+   "f": 2000,
+   "g": 0.16
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.0,
+   "d": 0.45,
+   "f0": 600,
+   "f1": 2200,
+   "g": 0.26
+  },
+  {
+   "kind": "whoosh",
+   "t": 9.1,
+   "d": 0.4,
+   "f0": 2000,
+   "f1": 700,
+   "g": 0.22
+  },
+  {
+   "kind": "tick",
+   "t": 10.3,
+   "f": 2000,
+   "g": 0.16
+  },
+  {
+   "kind": "tick",
+   "t": 10.7,
+   "f": 1900,
+   "g": 0.16
+  },
+  {
+   "kind": "tick",
+   "t": 11.2,
+   "f": 1700,
+   "g": 0.24
+  }
+ ],
+ "ip_note": "Design evokes a third-party video-game mushroom. Never write the franchise or company name in VO, on-screen text, captions, titles or hashtags."
+}
