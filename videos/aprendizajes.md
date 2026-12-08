@@ -111,4 +111,4 @@ Prueba propia:
 ## 8/12: el formato "aviso" no escala (ver formato_valor_primero.md)
 - Investigación con 325 Shorts de impresión 3D ordenados por vistas: lo que pasa los 10 M es real (objetos impresos en la mano, sonido real, ASMR, fidgets, "impreso contra real", rankings). Nada de lo que viraliza es render con voz IA.
 - Ventas en Cults desde que arrancaron los videos (6/12): 0 del dino y 0 del perro, con unas 5.000 vistas. Las 2 ventas de diciembre son de diseños sin video. Hipótesis: público equivocado (dueños de perros, no gente con impresora).
-- Formato nuevo: tip útil para quien imprime, con nuestro diseño como ejemplo, pedido de "guardar" y crédito chico al final. Prototipo: tip de roscas (videos/formatos/tip-roscas/tip.py, tmp_publish/tip_threads_en.mp4 y tip_threads_es.mp4).
+- Formato nuevo: tip útil para quien imprime, con nuestro diseño como ejemplo, pedido de "guardar" y crédito chico al final. Primer prototipo (roscas paradas) descartado por básico, a pedido del usuario. Prototipo vigente: scarf seam (videos/formatos/tips/tip_seam.py, tmp_publish/tip_seam_en.mp4 y tip_seam_es.mp4).

@@ -54,34 +54,37 @@ Pero ese no es el único problema, y hay dos más graves:
 
 **La idea:** el video enseña algo útil para cualquiera que imprime. Nuestro diseño aparece como ejemplo, no como producto. La compra queda como opción.
 
-### Estructura (12 a 14 s)
+### Estructura (13 a 15 s)
 
 | Tiempo | Qué pasa | Para qué |
 |---|---|---|
-| 0 a 2,5 s | **El problema**, en pregunta: "¿Tus roscas impresas no cierran?" | El que imprime se reconoce al instante |
-| 2,5 a 5 s | **La solución** en una frase: "Imprímelas paradas" | Se entiende en un segundo |
-| 5 a 10 s | **El porqué**, con un diagrama animado (✗ contra ✓) | Le da valor real; es lo que se guarda |
-| 10 s al final | **"Guárdalo para tu próxima impresión"** y una línea chica: "Modelo: HowItPrints en Cults3D" | Pide guardar, que es señal de alcance. El producto es opcional |
+| 0 a 2,3 s | **Un problema que el que imprime ve siempre**: "¿Ves esa línea en tus piezas redondas?" | Se reconoce al instante |
+| 2,3 a 5 s | **La promesa**: "Es la costura. Hazla desaparecer." | Da un motivo para quedarse |
+| 5 a 11 s | **El porqué**, con un diagrama animado (✗ contra ✓) | Le da valor real; es lo que se guarda |
+| 11 s al final | **El nombre exacto del ajuste**, "Guárdalo" y una línea chica: "Modelo: HowItPrints en Cults3D" | Se puede aplicar ya. El producto es opcional |
 
 ### Reglas
 
-1. **Nunca más "STL FILE ON CULTS3D / SEARCH" gigante al final.** La marca va en una línea chica, como crédito.
-2. **Llamado a guardar o a comentar**, nunca a comprar: "Guárdalo", "¿Cuál te pasó a ti?".
-3. **El link va solo en el texto del post** y en un comentario fijado.
-4. **El tip tiene que ser cierto y verificable.** Nada de números inventados.
-5. **Cada tip sale de un diseño propio.** El ejemplo siempre es nuestro, así la gente que quiere el modelo ya sabe dónde buscarlo.
+1. **El tip no puede ser básico.** Si alguien con 6 meses de impresora ya lo sabe, se va en 1 s, y ese es justo el público que compra STL.
+   - Prueba antes de producir: ¿el tip nombra un **ajuste o una técnica concreta** que no viene activada de fábrica, o un porqué que casi nadie sabe explicar?
+   - Descartado por básico: "imprime las roscas paradas", "más paredes y menos relleno", "45° sin soportes", "PETG para exterior".
+2. **Nunca más "STL FILE ON CULTS3D / SEARCH" gigante al final.** La marca va en una línea chica, como crédito.
+3. **Llamado a guardar o a comentar**, nunca a comprar.
+4. **El link va solo en el texto del post** y en un comentario fijado.
+5. **Cierto y verificable:** se nombra el ajuste como aparece en el programa. Nada de números inventados.
+6. **El ejemplo siempre es un diseño propio.**
 
-### Banco de tips (cada uno con un diseño propio de ejemplo)
+### Banco de tips (no básicos)
 
-| Tip | Diseño de ejemplo |
-|---|---|
-| Roscas: imprimirlas paradas (**prototipo hecho**) | Hongo escondite |
-| Una bisagra impresa en el lugar necesita unos 0,3 mm de holgura | Yerbera con bisagra |
-| Por qué una pieza se rompe "en capas": hay que orientarla según el esfuerzo | Clip de botella para cinturón |
-| Las paredes dan más resistencia que el relleno | Garras para carne |
-| Ángulo de 45°: hasta ahí no hacen falta soportes | Portamanguera de pared |
-| PETG o PLA según dónde va la pieza (sol, calor, lavavajillas) | Gotero para manguera, pata de silla |
-| Cómo imprimir piezas que encastran sin lijar (tolerancias) | Cubos para matemática |
+| Tip | Por qué no es básico | Diseño de ejemplo |
+|---|---|---|
+| **Scarf seam**: la costura en rampa borra la línea vertical (**prototipo hecho**) | Es un ajuste de OrcaSlicer y Bambu Studio de 2024 que viene apagado | Hongo escondite |
+| **Agujeros que salen chicos**: el programa convierte el círculo en un polígono, y el ajuste "X-Y hole compensation" lo corrige | Casi todos lijan o agrandan el agujero en el CAD sin saber por qué pasa | Portamanguera, soporte de gorras (agujeros para tornillos) |
+| **Pata de elefante en tapas a rosca**: la primera capa aplastada cierra la rosca de la tapa | Todos culpan a la rosca, no a la primera capa | Tapa del hongo (se imprime con la boca abajo) |
+| **Pausa en una capa para meter tuercas o imanes** que quedan atrapados adentro | Mucha gente no sabe que se puede pausar en una capa exacta | Cajas y tapas con cierre |
+| **Puente de sacrificio en agujeros avellanados** impresos al revés | Truco avanzado: dos capas de puente cruzadas y sin soportes | Piezas que van atornilladas |
+| **Recocer PLA**: aguanta más calor, pero se encoge y hay que compensarlo | Pocos lo prueban, y menos saben compensar el encogimiento | Piezas para el auto o el sol |
+| **Bisagra impresa en el lugar**: la holgura depende de la boquilla, no del diseño | Explica por qué el mismo archivo se traba en una impresora y en otra no | Yerbera con bisagra |
 
 ## 4. El cambio que más rinde, y depende de vos
 
@@ -93,7 +96,7 @@ Pero ese no es el único problema, y hay dos más graves:
 
 ## 5. Cómo medimos si funciona (contra los avisos)
 
-Comparamos el tip de roscas contra el promedio del dino y el perro, en el mismo horario:
+Comparamos el tip de la costura contra el promedio del dino y el perro, en el mismo horario:
 
 | Métrica | Avisos (dino y perro v2) | Objetivo del tip |
 |---|---|---|
