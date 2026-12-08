@@ -82,6 +82,11 @@ for i in range(2): place(sfx, click(3000 + 300 * i), T_EYES + 0.18 * i + 0.3, 0.
 for i in range(5): place(sfx, click(2600 + 180 * i), T_SPOTS + 0.16 * i + 0.3, 0.7)
 for j in range(9): place(sfx, click(1500 + 60 * (j % 2)), T_CAP + 0.1 + j * 0.1, 0.35)   # thread ratchet
 place(sfx, thunk(), T_CAP1, 0.9); place(sfx, click(2200), T_CAP1, 0.6)
+def clink():
+    n = int(0.6 * SR); tt = np.arange(n) / SR
+    return sum(np.sin(2 * np.pi * f * tt) * np.exp(-tt * d) * g for f, d, g in ((2850, 9, 0.6), (4120, 12, 0.4), (5930, 16, 0.3), (7300, 22, 0.2)))
+place(sfx, whoosh(0.25, 2000, 6000), 8.25, 0.25)
+place(sfx, clink(), 8.42, 0.9); place(sfx, clink(), 8.55, 0.5)
 vo = np.zeros(N)
 for t0, _, a, _ in VO: place(vo, a, t0)
 vo /= np.abs(vo).max() + 1e-9; vo *= 0.85

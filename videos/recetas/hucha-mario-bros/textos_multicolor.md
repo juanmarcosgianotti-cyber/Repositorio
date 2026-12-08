@@ -1,4 +1,4 @@
-# Tip: multicolor sin impresora multicolor (hongo escondite)
+# Tip: multicolor sin impresora multicolor (hongo alcancía, con ranura para monedas)
 
 Video: `tmp_publish/multicolor_EN.mp4` y `multicolor_ES.mp4` (9,6 s, en loop).
 Regla de siempre: nunca nombrar la franquicia ni la empresa del hongo.
@@ -8,7 +8,7 @@ No AMS? No problem 🎨
 Split the model into one file per color, print each color as a normal single-color print, then assemble it (a drop of glue for the small parts).
 ✅ zero purge waste ✅ no prime tower ✅ works on any printer
 Save this for your next multicolor print 🔖
-Model: my secret stash, already split by color. HowItPrints on Cults3D (link in bio)
+Model: my mushroom money box (coin slot on top), already split by color. HowItPrints on Cults3D (link in bio)
 3D render · AI voice
 #3dprinting #3dprintingtips #bambulab #multicolor #3dprinter
 
@@ -17,7 +17,7 @@ Model: my secret stash, already split by color. HowItPrints on Cults3D (link in 
 Separa el modelo en un archivo por color, imprime cada color como una impresión normal de un solo color y después ármalo (una gota de pegamento para las piezas chicas).
 ✅ cero desperdicio de purga ✅ sin torre de purga ✅ sirve en cualquier impresora
 Guárdalo para tu próxima pieza multicolor 🔖
-Modelo: mi escondite secreto, ya separado por color. HowItPrints en Cults3D (link en la bio)
+Modelo: mi alcancía hongo (ranura para monedas arriba), ya separada por color. HowItPrints en Cults3D (link en la bio)
 Render 3D · voz IA
 #impresion3d #impresora3d #3dprinting #bambulab #multicolor
 
