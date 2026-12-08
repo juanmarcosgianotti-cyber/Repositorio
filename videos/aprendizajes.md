@@ -93,3 +93,14 @@ Prueba propia:
   - Short perro EN: https://www.youtube.com/shorts/TYweJcLTHTk
 - YouTube verificado por teléfono el 7/12 (links clicables). La API de YouTube vía Composio se quedó sin cupo diario el 7/12 (se renueva 08:00 UTC).
 - 7/12 21:36 UTC: TikTok dino (9 h) y perro (1,5 h) en 0 reproducciones, 0 seguidores. Diagnóstico: la cuenta, no el contenido. Los 6 TikTok programados en Metricool pasaron a borrador (draft) hasta que el usuario revise el estado de la cuenta en la app. Short duplicado del perro: OaT3bdJ3pZM (borrar).
+
+## Reel perro EN vs dino EN (8/12 02:00 UTC)
+| | Dino (15 h) | Perro (6 h) |
+|---|---|---|
+| Alcance | 1.480 | 181 |
+| Reproducciones | 1.768 | 207 |
+| Se van en los primeros 3 s | 28,1 % | 57,7 % |
+| Visualización media | 9,1 s de 17,6 (52 %) | 5,2 s de 12,3 (42 %) |
+- Causa principal: el gancho. El perro arranca con un primer plano oscuro (pelo negro tapando la bola) que en el celular no se entiende; el dino arranca con la boquilla imprimiendo, en movimiento y con pregunta. Regla: el primer cuadro tiene que entenderse sin sonido en 0,5 s, con buena luz y el objeto visible.
+- El carrusel de presentación (18:30 UTC) tuvo alcance 0: con 1 seguidor, los carruseles casi no se reparten a no seguidores. No usarlo como medida.
+- Idea tomada de un reel ajeno con 380 mil reproducciones: pedir un comentario con una palabra ("STL") y responder por mensaje privado con el link; suma comentarios (señal de alcance) y lleva a la ficha.
