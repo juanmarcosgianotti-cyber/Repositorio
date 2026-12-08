@@ -18,16 +18,16 @@ YEL, GRN = (255, 216, 77), (90, 230, 140)
 T = {
  'en': dict(voice='en-US-AvaNeural',
    vo=[(0.10, "No multicolor printer?"), (1.4, "Split it by color, and print each part on its own."),
-       (5.35, "Then put it together."), (6.5, "Zero purge waste. Save this.")],
+       (5.35, "Then put it together."), (6.5, "Zero purge waste. Comment color!")],
    hook=["NO MULTICOLOR", "PRINTER?"], split=["SPLIT IT", "BY COLOR"], each="1 COLOR = 1 PRINT",
    chips=dict(cap="RED ×1", spot="WHITE ×5", eye="BLACK ×2", base="BEIGE ×1"),
-   build="ASSEMBLE", waste="ZERO PURGE WASTE", save="SAVE THIS", credit="Model: HowItPrints on Cults3D", tag="3D RENDER"),
+   build="ASSEMBLE", waste="ZERO PURGE WASTE", save="COMMENT \"COLOR\" → 30% OFF", credit="Model: HowItPrints on Cults3D", tag="3D RENDER"),
  'es': dict(voice='es-MX-DaliaNeural',
    vo=[(0.10, "¿Sin impresora multicolor?"), (1.5, "Sepáralo por color e imprime cada pieza aparte."),
-       (5.35, "Después, ármalo."), (6.5, "Cero desperdicio. Guárdalo.")],
+       (5.35, "Después, ármalo."), (6.5, "Cero desperdicio. ¡Comenta color!")],
    hook=["¿SIN IMPRESORA", "MULTICOLOR?"], split=["SEPÁRALO", "POR COLOR"], each="1 COLOR = 1 IMPRESIÓN",
    chips=dict(cap="ROJO ×1", spot="BLANCO ×5", eye="NEGRO ×2", base="BEIGE ×1"),
-   build="ARMADO", waste="CERO DESPERDICIO DE PURGA", save="GUÁRDALO", credit="Modelo: HowItPrints en Cults3D", tag="RENDER 3D"),
+   build="ARMADO", waste="CERO DESPERDICIO DE PURGA", save="COMENTA \"COLOR\" → 30% OFF", credit="Modelo: HowItPrints en Cults3D", tag="RENDER 3D"),
 }[LANG]
 CHIPC = dict(cap=((220, 40, 35), (255, 255, 255)), spot=((245, 245, 240), (20, 20, 20)), eye=((20, 20, 24), (255, 255, 255)),
              base=((222, 190, 140), (30, 25, 20)))
