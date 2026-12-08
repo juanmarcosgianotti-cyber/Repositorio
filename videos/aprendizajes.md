@@ -113,3 +113,8 @@ Prueba propia:
 - Ventas en Cults desde que arrancaron los videos (6/12): 0 del dino y 0 del perro, con unas 5.000 vistas. Las 2 ventas de diciembre son de diseños sin video. Hipótesis: público equivocado (dueños de perros, no gente con impresora).
 - Formato nuevo: tip útil para quien imprime, con nuestro diseño como ejemplo, pedido de "guardar" y crédito chico al final. Primer prototipo (roscas paradas) descartado por básico, a pedido del usuario. Prototipo vigente: scarf seam (videos/formatos/tips/tip_seam.py, tmp_publish/tip_seam_en.mp4 y tip_seam_es.mp4).
 - 8/12: el tip del scarf seam también quedó descartado ("medio malo"). Nuevo tip a pedido del usuario: multicolor sin impresora multicolor (despiece del hongo por color, se arma pieza por pieza, en loop de 9,6 s). Videos: tmp_publish/multicolor_EN.mp4 y multicolor_ES.mp4. Escena: recetas/escondite-secreto-mario-bros/use_multicolor.py. Composición: formatos/tips/multicolor_compose.py. Textos: textos_multicolor.md. Sale por IG EN hoy a las 20:00 UTC.
+
+## 8/12 — Criterio del usuario: el objetivo es VENDER, no crecer en IG
+- Métrica principal de cada publicación: ventas en Cults del diseño mostrado en los 7 días siguientes (y clics al link si se pueden medir). Alcance, guardados y comentarios son secundarios: sirven solo si después se traducen en ventas.
+- Decisión: el gancho "Comenta COLOR" queda con 30% de descuento en la hucha y no con un archivo gratis. El archivo gratis traería más comentarios, pero de gente que busca cosas gratis y no un camino directo a una compra.
+- Reel multicolor EN movido a las 16:00 UTC como prueba de horario. Una sola muestra no prueba nada.
