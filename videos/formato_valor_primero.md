@@ -133,3 +133,32 @@ Comparamos el tip de la costura contra el promedio del dino y el perro, en el mi
 | Avatar y personaje recurrente | Sí, a mediano plazo | Una mascota impresa (por ejemplo el dino) que narra en primera persona. Da identidad sin mostrar tu cara |
 | Su tema ("mi IA trabaja mientras duermo") | **Como línea aparte** | Es **literalmente lo que estamos haciendo**: Claude arma, publica y mide los videos de HowItPrints. Una serie "Mi IA maneja mi tienda de impresión 3D", con los números reales (incluido el 0 en ventas), le habla a un público mucho más grande. **Riesgo:** ese público no compra STL. Hace crecer la cuenta, no las ventas, y puede mezclar el perfil de marca. |
 | 56 s de duración | No | Le funciona porque hay historia. En tips, de 10 a 15 s sigue siendo lo correcto |
+
+## 7. Segunda referencia: reel de @ramiro.cubria (8/12)
+
+**Números:** 1,01 M reproducciones, 40.800 me gusta y **40.100 comentarios**, 66 s. El texto del posteo es solo `Comentá "CLAUDE"`.
+
+**Qué hay en pantalla:**
+- fondo crema claro;
+- tarjetas de interfaz limpias que se animan (paleta naranja);
+- una mascota robot chiquita que aparece en cada tarjeta;
+- "PASO 1 / 2 / 3" como estructura;
+- subtítulos chicos abajo;
+- un cierre con una tarjeta grande que dice "Comentá "CLAUDE"" y "te mando el agente por privado".
+
+**Lo que se repite en las dos referencias:**
+1. **Comentarios iguales a me gusta:** pasa en las dos, y es por el pedido de comentar una palabra.
+2. **Lo que se ofrece es algo gratis para descargar** (un agente, un sistema) y llega por mensaje privado. No es un descuento.
+3. **Promesa de esfuerzo mínimo** ("vos no hacés nada") y una estructura en 3 pasos.
+4. **El pedido va en la primera línea del texto** (en este caso es lo único que hay), así se ve sin tocar "más".
+
+**Qué cambiamos ya:**
+- El pedido "Comment COLOR" pasó a la primera línea del texto de la hucha.
+
+**Recomendación (a decidir):**
+- Un 30 % de descuento sobre €1,37 son €0,41. Es una motivación débil para comentar.
+- Lo que hace funcionar el pedido en las dos referencias es **algo gratis**.
+- La versión fuerte es "Comenta COLOR y te paso **gratis** el archivo X". X puede ser un modelo chico y gratuito publicado en Cults; quien lo baja entra al perfil y ve los pagos.
+- **Límite:** no podemos mandar mensajes privados a quien comenta, solo responder en público. Por eso el link queda a la vista de todos. Igual la mayoría comenta sin leer las respuestas de los demás.
+
+**Estilo visual:** las tarjetas claras con mascota se pueden hacer con nuestra composición. Sirven sobre todo para tips de slicer ("PASO 1: separa por color en el slicer…").
