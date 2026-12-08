@@ -107,3 +107,29 @@ Comparamos el tip de la costura contra el promedio del dino y el perro, en el mi
 
 - **Si el tip gana:** desde el 12/12 la cola alterna 2 tips y 1 producto por semana.
 - **Si no gana:** el problema no es el formato sino que falta material real, y la sección 4 deja de ser opcional.
+
+## 6. Referencia analizada: reel de @davidmadrazo.ia (8/12)
+
+**Números:** 1,83 M reproducciones, 66.500 me gusta (3,6 %), **61.700 comentarios**, 56 s, voz clonada.
+
+**Qué hay en pantalla:**
+- un avatar pixel art del creador en un cuarto oscuro a la madrugada;
+- pantallas de software inventadas que se animan, con un cursor que hace clic;
+- subtítulos palabra por palabra, con una palabra clave en naranja.
+
+**Qué cuenta:** una historia en primera persona, "mi IA trabaja mientras duermo", y el mismo video es la prueba ("este video lo hizo él").
+
+**Por qué explotó:**
+1. **El tema es aspiracional y masivo:** ganar plata con IA sin hacer nada. No tiene nada que ver con la edición.
+2. **"Comenta MÁQUINA y te enseño…":** los comentarios casi igualan a los me gusta. Es una señal enorme para el algoritmo y alimenta el DM automático (ManyChat).
+3. **Un personaje reconocible y una historia,** no una lista de datos.
+
+**Qué nos sirve y qué no:**
+| Elemento | ¿Sirve? | Cómo lo usamos |
+|---|---|---|
+| Pedir un comentario con una palabra clave | **Sí, es lo más valioso** | "Comenta COLOR…". Nuestro Instagram por API **no puede iniciar mensajes privados a quien comenta**, pero sí **responder el comentario en público** con un código de descuento de Cults (se crea por API). Hay que revisar los comentarios cada pocas horas. |
+| Subtítulos palabra por palabra con palabra resaltada | **Sí** | Ya lo teníamos en los videos de producto; vuelve en los tips |
+| Pantallas de software animadas | **Sí, adaptado** | Un panel de slicer que se anima y muestra el ajuste exacto: es el idioma visual de quien imprime |
+| Avatar y personaje recurrente | Sí, a mediano plazo | Una mascota impresa (por ejemplo el dino) que narra en primera persona. Da identidad sin mostrar tu cara |
+| Su tema ("mi IA trabaja mientras duermo") | **Como línea aparte** | Es **literalmente lo que estamos haciendo**: Claude arma, publica y mide los videos de HowItPrints. Una serie "Mi IA maneja mi tienda de impresión 3D", con los números reales (incluido el 0 en ventas), le habla a un público mucho más grande. **Riesgo:** ese público no compra STL. Hace crecer la cuenta, no las ventas, y puede mezclar el perfil de marca. |
+| 56 s de duración | No | Le funciona porque hay historia. En tips, de 10 a 15 s sigue siendo lo correcto |
