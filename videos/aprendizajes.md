@@ -118,3 +118,9 @@ Prueba propia:
 - Métrica principal de cada publicación: ventas en Cults del diseño mostrado en los 7 días siguientes (y clics al link si se pueden medir). Alcance, guardados y comentarios son secundarios: sirven solo si después se traducen en ventas.
 - Decisión: el gancho "Comenta COLOR" queda con 30% de descuento en la hucha y no con un archivo gratis. El archivo gratis traería más comentarios, pero de gente que busca cosas gratis y no un camino directo a una compra.
 - Reel multicolor EN movido a las 16:00 UTC como prueba de horario. Una sola muestra no prueba nada.
+
+### Reel multicolor EN — publicado 8/12 16:02 UTC (PRUEBA DE HORARIO: 16:00 UTC en vez de 20:00)
+- media id: 18101885039691889 · https://www.instagram.com/reel/DgsYuymBn_O/
+- Primer comentario propio: 18086654015549201 ("Comment COLOR 👇 ...").
+- El descuento de Cults está activo: 30%, €0,96, vence el 16/12 03:59 CET.
+- Al medir: el horario y el formato (primer tip, no aviso) cambiaron juntos, así que no se puede separar el efecto de cada uno. La métrica principal son las ventas de la hucha hasta el 15/12.
