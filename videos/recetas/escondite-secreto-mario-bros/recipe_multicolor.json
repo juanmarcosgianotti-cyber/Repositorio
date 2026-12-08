@@ -1,0 +1,13 @@
+{
+ "slug": "escondite-secreto-mario-bros",
+ "name": "Mushroom Secret Stash - multicolor without AMS",
+ "fps": 24,
+ "dur": 9.6,
+ "parts": [
+  {"file": "base.stl", "color": [0.78, 0.6, 0.36], "print_rot": [90, 0, 0], "hero_rot": [90, 0, 0]},
+  {"file": "cabeza.stl", "color": [0.62, 0.012, 0.01], "print_rot": [90, 0, 0], "hero_rot": [90, 0, 0]}
+ ],
+ "shots": {"use": [0.0, 9.6]},
+ "use_module": "use_multicolor.py",
+ "ip_note": "Never write the franchise or company name anywhere."
+}
