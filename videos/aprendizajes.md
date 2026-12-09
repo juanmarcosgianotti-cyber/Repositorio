@@ -125,3 +125,4 @@ Prueba propia:
 - El descuento de Cults está activo: 30%, €0,96, vence el 16/12 03:59 CET.
 - Al medir: el horario y el formato (primer tip, no aviso) cambiaron juntos, así que no se puede separar el efecto de cada uno. La métrica principal son las ventas de la hucha hasta el 15/12.
 - YouTube Short multicolor EN: Metricool post 459535941, programado 8/12 13:15 ART. La descripción lleva el link directo https://cults3d.com/:1892947 en lugar de "Comment COLOR", porque en YouTube no hay respuestas automáticas. TikTok no se subió: sigue en pausa hasta que el usuario revise la cuenta (0 reproducciones en los primeros posts).
+- Comenta COLOR, resumen 8/12: 0 comentarios COLOR y 0 respuestas (Reel EN, ~8,5 h publicado; solo está el comentario propio).
