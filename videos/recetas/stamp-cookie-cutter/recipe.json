@@ -1,0 +1,293 @@
+{
+ "slug": "stamp-cookie-cutter-4-interchangeable-christmas-stamps-postage-stamp-cookies",
+ "name": "Stamp Cookie Cutter + 4 Christmas stamps",
+ "cults_url": "https://cults3d.com/:5390521",
+ "fps": 24,
+ "dur": 11.6,
+ "parts": [
+  {
+   "file": "cortador_estampilla.stl",
+   "color": [
+    0.3,
+    0.66,
+    0.92
+   ],
+   "print_rot": [
+    0,
+    0,
+    0
+   ],
+   "hero_rot": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "facts": {
+  "cookie_mm": [
+   35,
+   50
+  ],
+  "stamps": 4,
+  "dough_mm": 5
+ },
+ "shots": {
+  "use": [
+   2.2,
+   7.6
+  ]
+ },
+ "use_module": "use.py",
+ "segments": [
+  {
+   "t": [
+    0.0,
+    2.2
+   ],
+   "src": "photo",
+   "file": "img/06_gingerbread.jpg",
+   "kb": [
+    1.78,
+    1.92
+   ],
+   "tag": "REAL PHOTO"
+  },
+  {
+   "t": [
+    2.2,
+    7.6
+   ],
+   "src": "render",
+   "tag": "3D RENDER"
+  },
+  {
+   "t": [
+    7.6,
+    8.35
+   ],
+   "src": "photo",
+   "file": "img/05_candy_cane.jpg",
+   "kb": [
+    1.78,
+    1.92
+   ],
+   "tag": "REAL PHOTO"
+  },
+  {
+   "t": [
+    8.35,
+    9.1
+   ],
+   "src": "photo",
+   "file": "img/07_christmas_car.jpg",
+   "kb": [
+    1.78,
+    1.92
+   ],
+   "tag": "REAL PHOTO"
+  },
+  {
+   "t": [
+    9.1,
+    9.85
+   ],
+   "src": "photo",
+   "file": "img/08_elf_delivery.jpg",
+   "kb": [
+    1.78,
+    1.92
+   ],
+   "tag": "REAL PHOTO"
+  },
+  {
+   "t": [
+    9.85,
+    11.6
+   ],
+   "src": "photo",
+   "file": "img/06_gingerbread.jpg",
+   "kb": [
+    1.92,
+    1.78
+   ],
+   "tag": "REAL PHOTO"
+  }
+ ],
+ "lang": {
+  "en": {
+   "voice": "en-US-AvaNeural",
+   "vo": [
+    {
+     "t": 0.1,
+     "slot": 2.0,
+     "rate": 15,
+     "text": "Christmas cookies that look like stamps."
+    },
+    {
+     "t": 2.35,
+     "slot": 2.9,
+     "rate": 15,
+     "text": "Cut the dough, drop the stamp inside, press."
+    },
+    {
+     "t": 5.45,
+     "slot": 2.0,
+     "rate": 15,
+     "text": "The design stays after baking."
+    },
+    {
+     "t": 7.65,
+     "slot": 2.1,
+     "rate": 15,
+     "text": "One cutter, four Christmas stamps."
+    },
+    {
+     "t": 9.95,
+     "slot": 1.6,
+     "rate": 15,
+     "text": "Who are you baking with?"
+    }
+   ],
+   "hook": [
+    "CHRISTMAS COOKIES",
+    "THAT LOOK LIKE STAMPS"
+   ],
+   "labels": [
+    {
+     "t": [
+      3.3,
+      4.7
+     ],
+     "text": "INTERCHANGEABLE STAMP",
+     "anchor": "stamp",
+     "box": [
+      540,
+      640
+     ]
+    }
+   ],
+   "facts_label": {
+    "t": [
+     7.65,
+     9.8
+    ],
+    "text": "1 CUTTER · 4 STAMPS"
+   },
+   "question": [
+    "WHO ARE YOU",
+    "BAKING WITH?"
+   ],
+   "cta": [
+    "STL FILE ON CULTS3D",
+    "SEARCH: HOWITPRINTS"
+   ],
+   "cta_t": 10.5,
+   "replace": {}
+  },
+  "es": {
+   "voice": "es-MX-DaliaNeural",
+   "vo": [
+    {
+     "t": 0.1,
+     "slot": 2.0,
+     "rate": 15,
+     "text": "Galletas navideñas que parecen estampillas."
+    },
+    {
+     "t": 2.35,
+     "slot": 2.9,
+     "rate": 15,
+     "text": "Cortas la masa, pones el sello y presionas."
+    },
+    {
+     "t": 5.45,
+     "slot": 2.0,
+     "rate": 15,
+     "text": "El dibujo queda al hornear."
+    },
+    {
+     "t": 7.65,
+     "slot": 2.1,
+     "rate": 15,
+     "text": "Un cortador, cuatro sellos navideños."
+    },
+    {
+     "t": 9.95,
+     "slot": 1.6,
+     "rate": 15,
+     "text": "¿Con quién las harías?"
+    }
+   ],
+   "hook": [
+    "GALLETAS NAVIDEÑAS",
+    "QUE PARECEN ESTAMPILLAS"
+   ],
+   "labels": [
+    {
+     "t": [
+      3.3,
+      4.7
+     ],
+     "text": "SELLO INTERCAMBIABLE",
+     "anchor": "stamp",
+     "box": [
+      540,
+      640
+     ]
+    }
+   ],
+   "facts_label": {
+    "t": [
+     7.65,
+     9.8
+    ],
+    "text": "1 CORTADOR · 4 SELLOS"
+   },
+   "question": [
+    "¿CON QUIÉN",
+    "LAS HARÍAS?"
+   ],
+   "cta": [
+    "ARCHIVO STL EN CULTS3D",
+    "BUSCA: HOWITPRINTS"
+   ],
+   "cta_t": 10.5,
+   "replace": {}
+  }
+ },
+ "music": {
+  "jingle": true,
+  "duck": 0.74
+ },
+ "sfx": [
+  {
+   "kind": "whoosh",
+   "t": 2.3,
+   "d": 0.6,
+   "f0": 2400,
+   "f1": 500,
+   "g": 0.25
+  },
+  {
+   "kind": "tick",
+   "t": 3.05,
+   "f": 900,
+   "g": 0.3
+  },
+  {
+   "kind": "tick",
+   "t": 4.42,
+   "f": 700,
+   "g": 0.35
+  },
+  {
+   "kind": "whoosh",
+   "t": 4.8,
+   "d": 0.6,
+   "f0": 600,
+   "f1": 2600,
+   "g": 0.22
+  }
+ ]
+}

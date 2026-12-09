@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "rules": "Siguiente = primer 'pendiente' (saltar 'en espera'). Al publicar: status='publicado', fechas y métricas en aprendizajes.md. Diciembre 2026: hasta el 21/12 van primero los diseños que sirven de regalo (garras, cubos, lápiz, gorras, puerco espín); jardín y verano después.",
  "queue": [
   {
@@ -25,18 +25,35 @@
    }
   },
   {
-   "slug": "escondite-secreto-mario-bros",
-   "name": "Hongo escondite (versión contenedor)",
-   "note": "nunca escribir el nombre de la franquicia; no usar el link de la ficha (el slug lo incluye)",
-   "status": "programado",
+   "slug": "stamp-cookie-cutter-4-interchangeable-christmas-stamps-postage-stamp-cookies",
+   "name": "Stamp Cookie Cutter + 4 Christmas stamps (nuevo, 7/12)",
+   "url": "https://cults3d.com/:5390521",
+   "why_now": "Navidad: hay que hornear antes del 24/12; diseño nuevo con fotos reales",
+   "status": "en producción",
    "programado": {
     "instagram": [
      "2026-12-11T20:00Z EN",
      "2026-12-12T23:00Z ES"
     ],
+    "youtube_metricool": [
+     "2026-12-11 17:00 ART EN",
+     "2026-12-12 20:00 ART ES"
+    ]
+   }
+  },
+  {
+   "slug": "escondite-secreto-mario-bros",
+   "name": "Hongo escondite (versión contenedor)",
+   "note": "nunca escribir el nombre de la franquicia; no usar el link de la ficha (el slug lo incluye); movido al 15-16/12 por el cortador de galletas",
+   "status": "programado",
+   "programado": {
+    "instagram": [
+     "2026-12-15T20:00Z EN",
+     "2026-12-16T23:00Z ES"
+    ],
     "tiktok_youtube_metricool": [
-     "2026-12-11 17:00 ART EN (458381101, 458381147)",
-     "2026-12-12 20:00 ART ES (458381250, 458381301)"
+     "2026-12-15 17:00 ART EN (460284889 YT, 460284923 TT borrador)",
+     "2026-12-16 20:00 ART ES (460284902 YT, 460284937 TT borrador)"
     ]
    }
   },
