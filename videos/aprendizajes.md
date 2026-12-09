@@ -126,3 +126,9 @@ Prueba propia:
 - Al medir: el horario y el formato (primer tip, no aviso) cambiaron juntos, así que no se puede separar el efecto de cada uno. La métrica principal son las ventas de la hucha hasta el 15/12.
 - YouTube Short multicolor EN: Metricool post 459535941, programado 8/12 13:15 ART. La descripción lleva el link directo https://cults3d.com/:1892947 en lugar de "Comment COLOR", porque en YouTube no hay respuestas automáticas. TikTok no se subió: sigue en pausa hasta que el usuario revise la cuenta (0 reproducciones en los primeros posts).
 - Comenta COLOR, resumen 8/12: 0 comentarios COLOR y 0 respuestas (Reel EN, ~8,5 h publicado; solo está el comentario propio).
+- 9/12 02:10 UTC (~10 h), Reel multicolor EN publicado a las 16:00 UTC:
+  - Instagram: alcance 113, 136 reproducciones, 2 me gusta (1,8 % del alcance), 0 guardados, 0 envíos, 0 COLOR. Visualización media 5,2 s de 9,6 (54 %).
+  - Comparación con el perro v2 a las ~10 h (20:00 UTC): alcance 490, visualización media 68 %.
+  - Ventas de la hucha: 0. La última venta de la tienda fue el 4/12; la última de la hucha, el 25/10.
+  - Short de YouTube: publicado (https://www.youtube.com/shorts/q134DpJ9jTA). No pude ver las vistas porque la cuota de la API de YouTube estaba agotada.
+  - Lectura: alcance 4 veces menor y visualización media más baja. Horario y formato cambiaron juntos, así que no se puede saber cuál de los dos lo explica. Con 113 cuentas, el porcentaje de me gusta no significa nada. El tip no cumplió ninguno de los objetivos de la sección 5 (guardados, envíos, visualización).
