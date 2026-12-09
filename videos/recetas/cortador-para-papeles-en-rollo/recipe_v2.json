@@ -1,0 +1,218 @@
+{
+ "slug": "cortador-para-papeles-en-rollo",
+ "name": "Wrapping Paper Cutter",
+ "cults_url": "https://cults3d.com/en/3d-model/tool/cortador-para-papeles-en-rollo",
+ "fps": 24,
+ "dur": 8.0,
+ "parts": [
+  {
+   "file": "cortador.stl",
+   "color": [
+    0.03,
+    0.32,
+    0.1
+   ],
+   "print_rot": [
+    90,
+    0,
+    0
+   ],
+   "hero_rot": [
+    90,
+    0,
+    0
+   ]
+  }
+ ],
+ "facts": {
+  "pieces": 1,
+  "length_mm": 120,
+  "fits_roll_mm": 70,
+  "layers": 600
+ },
+ "shots": {
+  "use": [
+   0.0,
+   8.0
+  ]
+ },
+ "use_module": "use_v2.py",
+ "segments": [
+  {
+   "t": [
+    0.0,
+    3.0
+   ],
+   "src": "render",
+   "tag": "3D RENDER"
+  },
+  {
+   "t": [
+    3.0,
+    5.2
+   ],
+   "src": "render",
+   "tag": "3D RENDER"
+  },
+  {
+   "t": [
+    5.2,
+    8.0
+   ],
+   "src": "render",
+   "tag": "3D RENDER"
+  }
+ ],
+ "lang": {
+  "en": {
+   "voice": "en-US-AvaNeural",
+   "vo": [
+    {
+     "t": 0.1,
+     "slot": 2.6,
+     "rate": 10,
+     "text": "Perfectly straight wrapping paper, in two seconds."
+    },
+    {
+     "t": 3.1,
+     "slot": 2.0,
+     "rate": 12,
+     "text": "A printed sleeve and a regular blade."
+    },
+    {
+     "t": 5.35,
+     "slot": 1.6,
+     "rate": 12,
+     "text": "Who needs this?"
+    }
+   ],
+   "hook": [
+    "WRAPPING PAPER HACK",
+    "DEAD STRAIGHT IN 2 S"
+   ],
+   "labels": [
+    {
+     "t": [
+      3.15,
+      5.1
+     ],
+     "text": "REGULAR CUTTER BLADE",
+     "anchor": "blade",
+     "box": [
+      540,
+      640
+     ]
+    }
+   ],
+   "question": [
+    "WHO NEEDS THIS",
+    "FOR CHRISTMAS?"
+   ],
+   "cta": [
+    "STL FILE ON CULTS3D",
+    "SEARCH: HOWITPRINTS"
+   ],
+   "cta_t": 6.4,
+   "replace": {
+    "Cults": "CULTS3D"
+   }
+  },
+  "es": {
+   "voice": "es-MX-DaliaNeural",
+   "vo": [
+    {
+     "t": 0.1,
+     "slot": 2.6,
+     "rate": 10,
+     "text": "Papel de regalo cortado derechito, en dos segundos."
+    },
+    {
+     "t": 3.1,
+     "slot": 2.0,
+     "rate": 12,
+     "text": "Una funda impresa y una hoja de cúter."
+    },
+    {
+     "t": 5.35,
+     "slot": 1.6,
+     "rate": 12,
+     "text": "¿Quién necesita esto?"
+    }
+   ],
+   "hook": [
+    "TRUCO PARA PAPEL DE REGALO",
+    "DERECHITO EN 2 SEGUNDOS"
+   ],
+   "labels": [
+    {
+     "t": [
+      3.15,
+      5.1
+     ],
+     "text": "HOJA DE CÚTER COMÚN",
+     "anchor": "blade",
+     "box": [
+      540,
+      640
+     ]
+    }
+   ],
+   "question": [
+    "¿QUIÉN NECESITA",
+    "ESTO EN NAVIDAD?"
+   ],
+   "cta": [
+    "ARCHIVO STL EN CULTS3D",
+    "BUSCA: HOWITPRINTS"
+   ],
+   "cta_t": 6.4,
+   "replace": {}
+  }
+ },
+ "music": {
+  "jingle": true,
+  "duck": 0.74
+ },
+ "sfx": [
+  {
+   "kind": "slice",
+   "t": [
+    0.1,
+    2.4
+   ],
+   "g": 0.22
+  },
+  {
+   "kind": "whoosh",
+   "t": 2.4,
+   "d": 0.5,
+   "f0": 900,
+   "f1": 2600,
+   "g": 0.22
+  },
+  {
+   "kind": "slice",
+   "t": [
+    3.0,
+    5.2
+   ],
+   "g": 0.16
+  },
+  {
+   "kind": "slice",
+   "t": [
+    5.2,
+    7.0
+   ],
+   "g": 0.2
+  },
+  {
+   "kind": "whoosh",
+   "t": 7.0,
+   "d": 0.5,
+   "f0": 900,
+   "f1": 2600,
+   "g": 0.22
+  }
+ ]
+}
