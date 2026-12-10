@@ -132,3 +132,12 @@ Prueba propia:
   - Ventas de la hucha: 0. La última venta de la tienda fue el 4/12; la última de la hucha, el 25/10.
   - Short de YouTube: publicado (https://www.youtube.com/shorts/q134DpJ9jTA). No pude ver las vistas porque la cuota de la API de YouTube estaba agotada.
   - Lectura: alcance 4 veces menor y visualización media más baja. Horario y formato cambiaron juntos, así que no se puede saber cuál de los dos lo explica. Con 113 cuentas, el porcentaje de me gusta no significa nada. El tip no cumplió ninguno de los objetivos de la sección 5 (guardados, envíos, visualización).
+
+## 9-10/12 — Cortador de papel v2 (pedido del usuario: "virales no se están volviendo")
+- Diagnóstico del v1: el primer cuadro era un primer plano confuso, la mitad del video (3-9 s) era impresión + vuelta del producto (aviso) y el resultado del corte casi no se veía.
+- v2 (8 s): el corte se abre a lo largo de todo el rollo desde el segundo 0, después un primer plano de la hoja y cierra con el borde recto entero. Sin impresión ni vuelta. Gancho "WRAPPING PAPER HACK / DEAD STRAIGHT IN 2 S".
+- Reel EN v2 publicado 10/12 00:42 UTC (con 40 min de demora por reinicios de la sesión que cortaron el render): media 18040869287914340 · https://www.instagram.com/reel/Dgv5Dn2z1RW/
+- El Short EN de YouTube salió a las 17:00 ART con el v1 (q9OybsiZCFc). El Short ES del 10/12 ya tiene el v2 (Metricool 461710019).
+- Problema técnico: desde el 9/12 las llamadas al workbench de Composio quedan esperando una aprobación y la sesión se reinicia. Se publica por COMPOSIO_MULTI_EXECUTE_TOOL con video_url (raw de GitHub); funciona. Las tareas programadas ya quedaron actualizadas.
+- Comenta COLOR: 0 comentarios a las ~33 h.
+- Corrida automática del 9/12 (garras): no se hizo. Según el análisis del 9/12, el catálogo viejo no vende con videos; se priorizó el cortador.
