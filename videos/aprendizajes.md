@@ -141,3 +141,4 @@ Prueba propia:
 - Problema técnico: desde el 9/12 las llamadas al workbench de Composio quedan esperando una aprobación y la sesión se reinicia. Se publica por COMPOSIO_MULTI_EXECUTE_TOOL con video_url (raw de GitHub); funciona. Las tareas programadas ya quedaron actualizadas.
 - Comenta COLOR: 0 comentarios a las ~33 h.
 - Corrida automática del 9/12 (garras): no se hizo. Según el análisis del 9/12, el catálogo viejo no vende con videos; se priorizó el cortador.
+- 10/12 12:41 UTC (~12 h): Reel cortador v2 EN: alcance 495, 639 reproducciones, visualización media 5,3 s de 8 (66 %), 0 me gusta, 0 guardados, 0 envíos. Alcance como el perro y 4 veces el del multicolor. Retiene, pero nadie interactúa. COLOR del multicolor: 0.
