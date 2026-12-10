@@ -11,7 +11,7 @@
    "why_now": "Navidad: publicar antes del 12/12",
    "send_to": "al que envuelve torcido",
    "wow": "corte recto en un deslizamiento",
-   "status": "programado",
+   "status": "publicado",
    "programado": {
     "instagram": [
      "2026-12-09T20:00Z EN",
@@ -22,6 +22,16 @@
      "2026-12-10 20:00 ART ES"
     ],
     "cults_gif": "agregado 2026-12-07 (posición 2)"
+   },
+   "publicado": {
+    "instagram": [
+     "2026-12-10T00:42Z EN v2 18040869287914340 https://www.instagram.com/reel/Dgv5Dn2z1RW/",
+     "2026-12-10T23:02Z ES v2 18119792399123980 https://www.instagram.com/reel/DgySaEivuz1/"
+    ],
+    "youtube": [
+     "EN v1 https://www.youtube.com/shorts/q9OybsiZCFc",
+     "ES v2 Metricool 461710019 (publicando 10/12 20:00 ART)"
+    ]
    }
   },
   {
