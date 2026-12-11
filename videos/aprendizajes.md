@@ -145,3 +145,8 @@ Prueba propia:
 - 10/12 23:02 UTC: Reel cortador v2 ES publicado: media 18119792399123980 · https://www.instagram.com/reel/DgySaEivuz1/. Short ES de YouTube (Metricool 461710019) en estado "publishing" a las 20:00 ART.
 - 10/12 23:00 UTC (~22 h): Reel cortador v2 EN: alcance 858, 1.088 reproducciones, visualización media 5,1 s de 8 (64 %), 1 me gusta, 0 guardados, 1 envío. Multicolor a las ~31 h: alcance 121, 145 reproducciones, 5,3 s de 9,6 (55 %), 2 me gusta, 0 guardados, 0 envíos. El v2 tiene 7 veces el alcance del multicolor y supera al perro v2 (490 a las ~10 h). Interacción prácticamente nula (0,1 % me gusta, 0 guardados). El formato "resultado primero" sirve para distribución, no para generar intención de compra. La venta se mide en el veredicto del 20/12.
 - 11/12 12:41 UTC: Comenta COLOR (multicolor EN): 0 comentarios de otras cuentas, 0 respuestas.
+
+## 11/12 — Reel galletas EN
+- Publicado 20:01 UTC: media 18057690926599134 · https://www.instagram.com/reel/Dg0ibY2BeLK/ · primer comentario con cults3d.com/:5390521 (18029127590928232).
+- Short EN de YouTube (Metricool 460300998, 17:00 ART): a las 20:00 UTC seguía PENDING, 3 h tarde. Metricool no lo publicó.
+- Short ES del cortador v2 publicado: https://www.youtube.com/shorts/xlAzCiKM5Mw
