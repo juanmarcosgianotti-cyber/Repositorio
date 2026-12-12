@@ -150,3 +150,9 @@ Prueba propia:
 - Publicado 20:01 UTC: media 18057690926599134 · https://www.instagram.com/reel/Dg0ibY2BeLK/ · primer comentario con cults3d.com/:5390521 (18029127590928232).
 - Short EN de YouTube (Metricool 460300998, 17:00 ART): a las 20:00 UTC seguía PENDING, 3 h tarde. Metricool no lo publicó.
 - Short ES del cortador v2 publicado: https://www.youtube.com/shorts/xlAzCiKM5Mw
+
+## 12/12 — Galletas EN a ~16 h y cambio de apertura
+- Comenta COLOR 12/12: 0 comentarios de otras cuentas, 0 respuestas.
+- Short EN galletas publicado (con ~3 h de demora de Metricool): https://www.youtube.com/shorts/oWja82vW8Ns
+- Reel galletas EN a ~16 h: alcance 112, 116 reproducciones, **visualización media 1,5 s de 11,6 (13 %)**, 0 me gusta, 0 guardados, 0 envíos. Es la peor retención de todos los videos (el resto tuvo 54-68 %). Diagnóstico: abría con una foto fija con zoom lento durante 2,2 s y parece un post estático, así que la gente pasa de largo.
+- Cambio para el ES (v2): los primeros 2,2 s pasan a ser 4 cortes rápidos de fotos reales (0,55 s cada uno, con zoom), con el gancho fijo encima. Del 2,2 en adelante no cambia nada. Archivos tmp_publish/galletas_v2_EN/ES.mp4, QA sin fallas. Solo cambia la apertura, así que la comparación EN v1 contra ES v2 mide eso (idioma y día también cambian).

@@ -162,7 +162,7 @@ def frame(i):
     if tag: pill(img, tag, 0, 232, 26, fg=(255, 255, 255), bg=(0, 0, 0, 125), pad=(16, 9), fnt=FS, left=44)
     P = PROJ.get(str(i))
     # hook
-    if t < SEGS[0]['t'][1] - 0.08:
+    if t < R.get('hook_until', SEGS[0]['t'][1]) - 0.08:
         pill(img, L['hook'][0], W / 2, 340, 66)
         pill(img, L['hook'][1], W / 2, 444, 66, bg=(255, 216, 77, 248))
     # print: label + layer counter
