@@ -160,3 +160,5 @@ Prueba propia:
 - Reel galletas EN a ~27 h: igual que a las 16 h (alcance 112, 116 reproducciones, 1,5 s de media, 0 interacciones). Instagram dejó de mostrarlo después de la prueba inicial.
 - Short ES de YouTube (Metricool 460300997): todavía pendiente a la hora de publicarse, igual que el EN, que salió con 3 h de demora.
 - Ventas del cortador de galletas: quedan para el veredicto del 20/12.
+- 13/12 12:41 UTC: Comenta COLOR: 0 comentarios de otras cuentas, 0 respuestas.
+- Reel galletas ES v2 a ~14 h: alcance 101, 103 reproducciones, visualización media 2,1 s de 11,6 (18 %), 0 interacciones. Contra el EN v1 (1,5 s) mejora un poco, pero sigue muy lejos del 5 s de los otros videos. Los cortes rápidos no lo salvaron: el problema es el video (fotos de galletas, que se leen como un producto quieto), no solo los primeros 2 s. Los que retuvieron (cortador v2, perro) muestran movimiento o una acción con resultado desde el segundo 0.
