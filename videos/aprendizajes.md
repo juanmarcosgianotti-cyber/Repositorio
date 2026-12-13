@@ -162,3 +162,17 @@ Prueba propia:
 - Ventas del cortador de galletas: quedan para el veredicto del 20/12.
 - 13/12 12:41 UTC: Comenta COLOR: 0 comentarios de otras cuentas, 0 respuestas.
 - Reel galletas ES v2 a ~14 h: alcance 101, 103 reproducciones, visualización media 2,1 s de 11,6 (18 %), 0 interacciones. Contra el EN v1 (1,5 s) mejora un poco, pero sigue muy lejos del 5 s de los otros videos. Los cortes rápidos no lo salvaron: el problema es el video (fotos de galletas, que se leen como un producto quieto), no solo los primeros 2 s. Los que retuvieron (cortador v2, perro) muestran movimiento o una acción con resultado desde el segundo 0.
+
+## 13/12 — Reel dino ES y foto completa de Instagram
+- Reel dino ES publicado 22:56 UTC: media 18120062945608370 · https://www.instagram.com/reel/Dg6AFEZsVg9/ (video_url fijado al commit 735cde1). Short ES de YouTube (Metricool 458347512): pendiente, como siempre sale con demora. TikTok: borrador, sigue en pausa.
+- Short ES galletas publicado: https://www.youtube.com/shorts/TKePXZtWp1k
+- Todos los Reels a hoy (alcance · reproducciones · visualización media · guardados · envíos):
+  - Dino EN (6/12): 1491 · 1781 · 9,1 s · 2 · 0  ← el mejor por lejos
+  - Cortador v2 EN (10/12): 866 · 1101 · 5,1 s de 8 · 0 · 1
+  - Perro EN (8/12): 492 · 662 · 8,3 s · 1 · 0
+  - Cortador v2 ES (10/12): 132 · 174 · 5,6 s de 8 · 0 · 0
+  - Multicolor EN (8/12): 122 · 146 · 5,3 s · 0 · 0
+  - Galletas EN v1 (11/12): 112 · 116 · 1,5 s · 0 · 0
+  - Galletas ES v2 (12/12): 102 · 104 · 2,1 s · 0 · 0
+- ES contra EN: el mismo video del cortador, con la misma retención, alcanzó 132 en ES contra 866 en EN (6,5 veces menos). Con las galletas dan parecido porque las dos fallaron. Lectura: con esta cuenta, el español no consigue distribución. Si se vuelve a publicar algo, solo en inglés.
+- Ningún Reel pasó de 1.500 cuentas ni de 2 guardados. Ventas atribuibles: 0 hasta ahora (el veredicto de las galletas es el 20/12).
