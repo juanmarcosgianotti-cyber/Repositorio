@@ -176,3 +176,4 @@ Prueba propia:
   - Galletas ES v2 (12/12): 102 · 104 · 2,1 s · 0 · 0
 - ES contra EN: el mismo video del cortador, con la misma retención, alcanzó 132 en ES contra 866 en EN (6,5 veces menos). Con las galletas dan parecido porque las dos fallaron. Lectura: con esta cuenta, el español no consigue distribución. Si se vuelve a publicar algo, solo en inglés.
 - Ningún Reel pasó de 1.500 cuentas ni de 2 guardados. Ventas atribuibles: 0 hasta ahora (el veredicto de las galletas es el 20/12).
+- 14/12 12:41 UTC: Comenta COLOR: 0 (6 días seguidos en 0, el Reel quedó en 122 de alcance). Desactivé la tarea "Comenta COLOR" 2 días antes de lo previsto: no tiene sentido seguir revisando un Reel que ya no se muestra, y el descuento vence el 15/12.
