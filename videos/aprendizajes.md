@@ -177,3 +177,10 @@ Prueba propia:
 - ES contra EN: el mismo video del cortador, con la misma retención, alcanzó 132 en ES contra 866 en EN (6,5 veces menos). Con las galletas dan parecido porque las dos fallaron. Lectura: con esta cuenta, el español no consigue distribución. Si se vuelve a publicar algo, solo en inglés.
 - Ningún Reel pasó de 1.500 cuentas ni de 2 guardados. Ventas atribuibles: 0 hasta ahora (el veredicto de las galletas es el 20/12).
 - 14/12 12:41 UTC: Comenta COLOR: 0 (6 días seguidos en 0, el Reel quedó en 122 de alcance). Desactivé la tarea "Comenta COLOR" 2 días antes de lo previsto: no tiene sentido seguir revisando un Reel que ya no se muestra, y el descuento vence el 15/12.
+
+## 14/12 — Reel perro ES + corrección
+- Reel perro ES v2 publicado 22:56 UTC: media 18119609192029769 · https://www.instagram.com/reel/Dg8k6qFhnJm/ (video_url fijado al commit 094d6c0).
+- **Corrección a lo del 13/12:** el dino ES a ~24 h llegó a alcance 1366, 1709 reproducciones, 9,2 s de media, 3 guardados y **25,6 % que se va en los primeros 3 s**, casi igual que el dino EN (1491). O sea que el español SÍ consigue distribución cuando el video retiene. Mi conclusión de ayer ("con esta cuenta el español no consigue distribución") salió de un solo par (cortador) y estaba mal.
+- % que se va en los primeros 3 s: dino ES 25,6 · cortador ES 38,5 · cortador EN 44,8 · galletas ES v2 85,6 · galletas EN 93,7.
+- Lectura: el dino es el único diseño que rinde en los dos idiomas (unas 1.400 cuentas, más de 9 s de media, guardados). Las galletas pierden casi a todos en los primeros 3 s. El cortador queda en el medio, con un alcance muy distinto entre idiomas que no tiene una explicación clara (puede ser simple varianza de la prueba inicial).
+- Pendiente para el 20/12: ventas del dino en Cults desde el 6/12. Si alguna vez hubo un video que pudo vender, es ese.
