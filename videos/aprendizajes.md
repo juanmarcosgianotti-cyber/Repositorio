@@ -184,3 +184,8 @@ Prueba propia:
 - % que se va en los primeros 3 s: dino ES 25,6 · cortador ES 38,5 · cortador EN 44,8 · galletas ES v2 85,6 · galletas EN 93,7.
 - Lectura: el dino es el único diseño que rinde en los dos idiomas (unas 1.400 cuentas, más de 9 s de media, guardados). Las galletas pierden casi a todos en los primeros 3 s. El cortador queda en el medio, con un alcance muy distinto entre idiomas que no tiene una explicación clara (puede ser simple varianza de la prueba inicial).
 - Pendiente para el 20/12: ventas del dino en Cults desde el 6/12. Si alguna vez hubo un video que pudo vender, es ese.
+
+## 15/12 — Reel hongo EN
+- Publicado 20:01 UTC: media 18236003275333606 · https://www.instagram.com/reel/Dg-1m3ghb1V/ (video_url fijado al commit e7cf1ba). Short EN de YouTube (Metricool 460284889): pendiente a la hora de publicarse (sale con demora, como los anteriores). TikTok: borrador.
+- Short ES del dino publicado: https://www.youtube.com/shorts/CxNUUZ3gONs
+- Reel perro ES v2 a ~21 h: alcance 1601, 2224 reproducciones, 8,9 s de media, 26,8 % se va en los primeros 3 s, 0 guardados, 0 envíos. Es el Reel con más alcance de la cuenta. Confirma el patrón: cuando se va menos del 30 % en los primeros 3 s, el Reel llega a unas 1.400-1.600 cuentas, sin importar el idioma. Las interacciones siguen en cero.
