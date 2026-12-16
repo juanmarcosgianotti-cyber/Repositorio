@@ -189,3 +189,9 @@ Prueba propia:
 - Publicado 20:01 UTC: media 18236003275333606 · https://www.instagram.com/reel/Dg-1m3ghb1V/ (video_url fijado al commit e7cf1ba). Short EN de YouTube (Metricool 460284889): pendiente a la hora de publicarse (sale con demora, como los anteriores). TikTok: borrador.
 - Short ES del dino publicado: https://www.youtube.com/shorts/CxNUUZ3gONs
 - Reel perro ES v2 a ~21 h: alcance 1601, 2224 reproducciones, 8,9 s de media, 26,8 % se va en los primeros 3 s, 0 guardados, 0 envíos. Es el Reel con más alcance de la cuenta. Confirma el patrón: cuando se va menos del 30 % en los primeros 3 s, el Reel llega a unas 1.400-1.600 cuentas, sin importar el idioma. Las interacciones siguen en cero.
+
+## 16/12 — Reel hongo ES (último programado)
+- Publicado 23:01 UTC: media 18106284146450718 · https://www.instagram.com/reel/DhBvASlhocH/. Short ES de YouTube (Metricool 460284902): pendiente a la hora de publicarse. TikTok: borrador.
+- Short EN del hongo publicado: https://www.youtube.com/shorts/yav1Wv-SCW8
+- Reel hongo EN a ~27 h: alcance 143, 178 reproducciones, 5,4 s de media, 40,8 % se va en los primeros 3 s, 0 guardados, 0 envíos. Entra en el patrón: más del 35 % de abandono en 3 s y se queda cerca de 100-150 cuentas.
+- No quedan más Reels programados. Lo próximo es el veredicto de ventas del 20/12.
